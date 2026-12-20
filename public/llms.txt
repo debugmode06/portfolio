@@ -9,7 +9,7 @@
 - Role: Computer Science Engineer | Full-Stack Developer | Mobile & Web Developer | UI/UX Designer
 - Website: https://iam-mohan.web.app/
 - Profile Image: https://iam-mohan.web.app/image/mohan-sundar-headshot.jpeg
-- Additional Public Photos: https://iam-mohan.web.app/image/mohan-sundar-portrait-1.jpeg, https://iam-mohan.web.app/image/mohan-sundar-portrait-2.jpeg, https://iam-mohan.web.app/image/mohan-sundar-profile.png
+- Additional Public Photos: https://iam-mohan.web.app/image/mohan-sundar-portrait-1.jpeg, https://iam-mohan.web.app/image/mohan-sundar-portrait-2.jpeg, https://iam-mohan.web.app/image/mohan-sundar-profile.webp
 - Location: Coimbatore, Tamil Nadu, India (IST, UTC+5:30)
 - Email: Mohan_s06@outlook.com
 - Phone / WhatsApp: +91 8940497627

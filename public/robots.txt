@@ -25,7 +25,7 @@ Allow: /image/
 Allow: /image/mohan-sundar-headshot.jpeg
 Allow: /image/mohan-sundar-portrait-1.jpeg
 Allow: /image/mohan-sundar-portrait-2.jpeg
-Allow: /image/mohan-sundar-profile.png
+Allow: /image/mohan-sundar-profile.webp
 Allow: /favicon.svg
 
 User-agent: Googlebot-News

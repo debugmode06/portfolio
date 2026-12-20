@@ -15,10 +15,10 @@ const proof = [
 ]
 
 const socials = [
-  { href: 'https://github.com/debugmode06',   icon: <GithubIcon size={21} colored />,    label: 'GitHub' },
-  { href: 'https://linkedin.com/in/mohans06', icon: <LinkedinIcon size={19} colored />,  label: 'LinkedIn' },
-  { href: 'https://x.com/mohans06',           icon: <XIcon size={18} colored />,         label: 'X' },
-  { href: 'https://instagram.com/mohans06',   icon: <InstagramIcon size={20} colored />, label: 'Instagram' },
+  { href: 'https://github.com/debugmode06', icon: <GithubIcon size={21} colored />, label: 'GitHub' },
+  { href: 'https://linkedin.com/in/mohans06', icon: <LinkedinIcon size={19} colored />, label: 'LinkedIn' },
+  { href: 'https://x.com/mohans06', icon: <XIcon size={18} colored />, label: 'X' },
+  { href: 'https://instagram.com/mohans06', icon: <InstagramIcon size={20} colored />, label: 'Instagram' },
 ]
 
 function CharReveal({ text, baseDelay = 0, italic = false }: { text: string; baseDelay?: number; italic?: boolean }) {
@@ -160,7 +160,7 @@ export default function Hero() {
               <div className="hero-portrait-cutout">
                 <img
                   className="hero-portrait-image"
-                  src="/image/mohan-sundar-profile.png"
+                  src="/image/mohan-sundar-profile.webp"
                   alt="Mohan Sundar (Mohan S), Computer Science Engineer and Full-Stack Developer"
                   width={1074}
                   height={1473}
