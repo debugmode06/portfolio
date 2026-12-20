@@ -1,46 +1,37 @@
 
-<?xml version="1.0" encoding="UTF-8"?>
-
 <urlset
     xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
     xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
-    <!-- Main Portfolio Homepage -->
     <url>
         <loc>https://iam-mohan.web.app/</loc>
         <lastmod>2026-12-20</lastmod>
 
-        <!-- Professional Profile Headshot -->
         <image:image>
             <image:loc>https://iam-mohan.web.app/image/mohan-sundar-headshot.jpeg</image:loc>
-            <image:title>Mohan Sundar (Mohan S) - Computer Science Engineer and Full-Stack Developer</image:title>
-            <image:caption>Professional photograph of Mohan Sundar, Computer Science Engineer and Full-Stack Developer in Coimbatore, India.</image:caption>
+            <image:title>Mohan Sundar - Computer Science Engineer and Full-Stack Developer</image:title>
+            <image:caption>Professional headshot of Mohan Sundar (Mohan S).</image:caption>
         </image:image>
 
-        <!-- Developer Portrait 1 -->
         <image:image>
             <image:loc>https://iam-mohan.web.app/image/mohan-sundar-portrait-1.jpeg</image:loc>
             <image:title>Mohan Sundar - Developer Portrait</image:title>
-            <image:caption>Portrait photograph of Mohan Sundar, Full-Stack Developer.</image:caption>
+            <image:caption>Portrait photograph of Mohan Sundar.</image:caption>
         </image:image>
 
-        <!-- Developer Portrait 2 -->
         <image:image>
             <image:loc>https://iam-mohan.web.app/image/mohan-sundar-portrait-2.jpeg</image:loc>
             <image:title>Mohan Sundar - Full-Stack Developer Portrait</image:title>
             <image:caption>Professional portrait of Mohan Sundar.</image:caption>
         </image:image>
 
-        <!-- Portfolio Hero Image -->
         <image:image>
             <image:loc>https://iam-mohan.web.app/image/mohan-sundar-profile.png</image:loc>
             <image:title>Mohan Sundar - Portfolio Profile Photograph</image:title>
-            <image:caption>Portfolio hero photograph of Mohan Sundar (Mohan S).</image:caption>
+            <image:caption>Portfolio hero photograph of Mohan Sundar.</image:caption>
         </image:image>
-
     </url>
 
-    <!-- Professional Resume -->
     <url>
         <loc>https://iam-mohan.web.app/resume.pdf</loc>
         <lastmod>2026-12-20</lastmod>
