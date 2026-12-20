@@ -1,150 +1,306 @@
-import { ArrowUp } from 'lucide-react'
-import { GithubIcon, LinkedinIcon, XIcon, InstagramIcon } from '../components/SocialIcons'
-import { Container } from '../components/ui'
-import LocalTime from '../components/LocalTime'
+import { useEffect, useState } from 'react'
+import {
+  ArrowRight,
+  ArrowUp,
+  Briefcase,
+  Check,
+  Clock,
+  Code2,
+  FileText,
+  Home,
+  Layers,
+  LayoutGrid,
+  Link2,
+  Mail,
+  MapPin,
+  Send,
+} from 'lucide-react'
+import { GithubIcon, InstagramIcon, LinkedinIcon, XIcon } from '../components/SocialIcons'
+import BrandLogo from '../components/BrandLogo'
 import { scrollToId, scrollToTop } from '../lib/smoothScroll'
 
 /* -------------------------------------------------------------------------- *
- *  FOOTER — full-width mega-signature over --bg-elev (chrome, not a Section). *
+ *  FOOTER — floating editorial card matching the Contact & Hero design.       *
  *                                                                             *
- *  The wordmark "Mohan S." sits at text-display scale and doubles as a   *
- *  back-to-top control. Below it: status, sitemap, and connect columns that   *
- *  stack on mobile, then a mono colophon row with tabular figures.            *
- *  No second hue, no gradient text — surname emphasis is Instrument italic.   *
+ *  Three balanced columns (Identity + Live Status · Quick Links · Connect)    *
+ *  over a soft cyan wave, followed by a crisp colophon + back-to-top action.  *
  * -------------------------------------------------------------------------- */
 
-const sitemap = [
-  { id: 'about',      label: 'About' },
-  { id: 'work',       label: 'Work' },
-  { id: 'stack',      label: 'Stack' },
-  { id: 'process',    label: 'Process' },
-  { id: 'experience', label: 'Experience' },
-  { id: 'contact',    label: 'Contact' },
+const quickLinks = [
+  { id: 'about',      label: 'About',      icon: Home },
+  { id: 'work',       label: 'Work',       icon: LayoutGrid },
+  { id: 'stack',      label: 'Stack',      icon: Layers },
+  { id: 'process',    label: 'Process',    icon: Code2 },
+  { id: 'experience', label: 'Experience', icon: Briefcase },
+  { id: 'contact',    label: 'Contact',    icon: Mail },
 ] as const
 
-const connect = [
-  { href: 'https://github.com/Mohan-S',     icon: <GithubIcon size={16} />,    label: 'GitHub · Mohan-S' },
-  { href: 'https://github.com/mindees',          icon: <GithubIcon size={16} />,    label: 'GitHub · mindees (org)' },
-  { href: 'https://linkedin.com/in/MohanS', icon: <LinkedinIcon size={16} />,  label: 'LinkedIn' },
-  { href: 'https://x.com/MohanS',           icon: <XIcon size={14} />,         label: 'X' },
-  { href: 'https://instagram.com/MohanS',   icon: <InstagramIcon size={16} />, label: 'Instagram' },
+const connectLinks = [
+  { href: 'https://github.com/debugmode06',   icon: <GithubIcon size={20} colored />,    label: 'GitHub' },
+  { href: 'https://linkedin.com/in/mohans06', icon: <LinkedinIcon size={18} colored />,  label: 'LinkedIn' },
+  { href: 'https://x.com/mohans06',           icon: <XIcon size={17} colored />,         label: 'X' },
+  { href: 'https://instagram.com/mohans06',   icon: <InstagramIcon size={19} colored />, label: 'Instagram' },
 ] as const
+
+function useIndiaTime() {
+  const [now, setNow] = useState(() => new Date())
+  useEffect(() => {
+    const id = setInterval(() => setNow(new Date()), 30_000)
+    return () => clearInterval(id)
+  }, [])
+  return new Intl.DateTimeFormat('en-US', {
+    hour: '2-digit',
+    minute: '2-digit',
+    hour12: false,
+    timeZone: 'Asia/Kolkata',
+  }).format(now)
+}
 
 export default function Footer() {
   const year = new Date().getFullYear()
+  const istTime = useIndiaTime()
+  const [linkCopied, setLinkCopied] = useState(false)
+
+  const copyPortfolioLink = async () => {
+    try {
+      await navigator.clipboard.writeText(window.location.origin)
+      setLinkCopied(true)
+      window.setTimeout(() => setLinkCopied(false), 2000)
+    } catch {
+      setLinkCopied(false)
+    }
+  }
 
   return (
-    <footer
-      aria-label="Site footer"
-      className="relative z-[1] border-t border-[color:var(--line)] bg-[color:var(--bg-elev)] pb-10 pt-[clamp(3.5rem,7vw,6rem)]"
-    >
-      <Container>
-        {/* ---- Mega-signature — also the back-to-top control ---- */}
-        <button
-          type="button"
-          data-cursor="target"
-          onClick={scrollToTop}
-          aria-label="Mohan S — back to top"
-          className="group block w-full text-left font-display text-display font-bold tracking-[-0.035em] text-[color:var(--ink)] transition-[transform,opacity] duration-200 ease-[var(--ease-out)] active:scale-[0.985] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[color:var(--accent)]"
+    <footer aria-label="Site footer" className="footer-section">
+      {/* Upper full-width band + soft bottom cyan wave */}
+      <div className="relative w-full overflow-hidden">
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 1440 120"
+          preserveAspectRatio="none"
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-16 w-full sm:h-20"
         >
-          Mohan{' '}
-          <span className="serif-italic text-[color:var(--ink)] transition-colors duration-200 group-hover:text-[color:var(--accent-strong)]">
-            S
-          </span>
-          <span aria-hidden="true" className="serif-italic text-[color:var(--accent-strong)]">.</span>
-        </button>
+          <path
+            d="M0 54C250 18 470 96 755 58C1040 20 1235 74 1440 32V120H0V54Z"
+            className="fill-[#B8EAF2]/35"
+          />
+          <path
+            d="M0 78C310 44 575 108 910 72C1150 46 1305 78 1440 54V120H0V78Z"
+            className="fill-[#B8EAF2]/45"
+          />
+        </svg>
 
-        <p className="mt-6 max-w-[60ch] text-body text-[color:var(--ink-muted)]">
-          Senior full-stack product engineer. I build frameworks, LLMs, and the apps on top.
-          All of it solo and open-source, with the repos public on GitHub.
-        </p>
-
-        {/* ---- Columns: Status · Sitemap · Connect (stack on mobile) ---- */}
-        <div className="mt-12 grid gap-10 border-t border-[color:var(--line)] pt-10 sm:grid-cols-2 md:grid-cols-12 md:gap-10">
-          {/* Status */}
-          <div className="md:col-span-4">
-            <p className="eyebrow">Status</p>
-            <p className="mt-4 inline-flex items-center gap-2 text-small text-[color:var(--ink-muted)]">
-              <span
-                aria-hidden="true"
-                className="relative h-1.5 w-1.5 rounded-full bg-[color:var(--ok)] before:absolute before:inset-0 before:animate-pulse-ring before:rounded-full before:bg-[color:var(--ok)]"
-              />
-              Open to full-time and freelance
-            </p>
-            <div className="mt-3">
-              <LocalTime />
-            </div>
-          </div>
-
-          {/* Sitemap */}
-          <nav aria-label="Footer navigation" className="md:col-span-4">
-            <p className="eyebrow">Sitemap</p>
-            <ul className="mt-4 grid grid-cols-2 gap-x-6 gap-y-2.5">
-              {sitemap.map(l => (
-                <li key={l.id}>
-                  <a
-                    href={`#${l.id}`}
-                    data-cursor="target"
-                    onClick={e => { e.preventDefault(); scrollToId(l.id) }}
-                    className="link-underline inline-flex min-h-[44px] items-center text-small text-[color:var(--ink-muted)]"
-                  >
-                    {l.label}
-                  </a>
-                </li>
-              ))}
-              <li>
-                <a
-                  href="/resume.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  data-cursor="target"
-                  className="link-underline inline-flex min-h-[44px] items-center text-small text-[color:var(--ink-muted)]"
-                >
-                  Resume
-                </a>
-              </li>
-            </ul>
-          </nav>
-
-          {/* Connect */}
-          <div className="md:col-span-4">
-            <p className="eyebrow">Connect</p>
-            <div className="mt-4 flex flex-wrap items-center gap-2">
-              {connect.map(s => (
-                <a
-                  key={s.label}
-                  href={s.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  data-cursor="target"
-                  aria-label={s.label}
-                  title={s.label}
-                  className="grid h-11 w-11 place-items-center rounded-[var(--r-sm)] border border-[color:var(--line)] bg-[color:var(--surface)] text-[color:var(--ink-muted)] transition-[transform,border-color,color] duration-200 ease-[var(--ease-out)] hover:-translate-y-0.5 hover:border-[color:var(--accent)] hover:text-[color:var(--accent-strong)] active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[color:var(--accent)]"
-                >
-                  {s.icon}
-                </a>
-              ))}
+        <div className="footer-inner relative z-[1] pb-12 pt-10 sm:pb-14 sm:pt-12">
+          <div className="grid gap-10 lg:grid-cols-[1.15fr_0.95fr_1fr] lg:gap-10">
+            {/* ===== LEFT COLUMN — Brand identity + bio + status pills ===== */}
+            <div className="min-w-0">
               <button
                 type="button"
                 onClick={scrollToTop}
                 data-cursor="target"
-                aria-label="Back to top"
-                className="grid h-11 w-11 place-items-center rounded-[var(--r-sm)] border border-[color:var(--accent)] bg-[color:var(--accent-glow)] text-[color:var(--accent-strong)] transition-[transform,box-shadow] duration-200 ease-[var(--ease-out)] hover:-translate-y-0.5 hover:shadow-[var(--shadow-glow)] active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[color:var(--accent)]"
+                aria-label="Mohan S — back to top"
+                className="group inline-flex items-center gap-3 rounded-[14px] text-left focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#20B8D0]"
               >
-                <ArrowUp size={16} strokeWidth={1.5} aria-hidden="true" />
+                <BrandLogo size={44} />
+                <span className="font-display text-[1.45rem] font-bold tracking-[-0.03em] text-[#0B1020] transition-colors duration-200 group-hover:text-[#20B8D0]">
+                  Mohan S<span aria-hidden="true" className="text-[#20B8D0]">.</span>
+                </span>
               </button>
+
+              <p className="mt-4 max-w-[38ch] text-[0.92rem] leading-[1.6] text-[#526079]">
+                Full-Stack Developer, Mobile &amp; Web Developer, and UI/UX Designer building
+                React.js, Flutter, Node.js, and MongoDB products—and founding Dayflow.app.
+              </p>
+
+              <div className="mt-5 flex flex-col items-start gap-2.5">
+                <span className="inline-flex items-center gap-2 rounded-full border border-[#E2E8F0] bg-white px-3.5 py-1.5 text-[0.78rem] font-medium text-[#0B1020] shadow-[0_2px_8px_rgba(15,23,42,0.04)]">
+                  <span
+                    aria-hidden="true"
+                    className="relative h-2 w-2 rounded-full bg-[#07875B] before:absolute before:inset-0 before:animate-pulse-ring before:rounded-full before:bg-[#07875B]"
+                  />
+                  Open to full-time &amp; freelance
+                </span>
+
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="inline-flex items-center gap-1.5 rounded-full border border-[#E2E8F0] bg-white px-3 py-1.5 text-[0.78rem] font-medium text-[#526079] shadow-[0_2px_8px_rgba(15,23,42,0.04)]">
+                    <MapPin size={13} strokeWidth={1.8} aria-hidden="true" className="text-[#94A3B8]" />
+                    Coimbatore, India
+                  </span>
+                  <span className="inline-flex items-center gap-1.5 rounded-full border border-[#E2E8F0] bg-white px-3 py-1.5 font-mono text-[0.76rem] tabular-nums text-[#526079] shadow-[0_2px_8px_rgba(15,23,42,0.04)]">
+                    <Clock size={13} strokeWidth={1.8} aria-hidden="true" className="text-[#94A3B8]" />
+                    {istTime} IST
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            {/* ===== MIDDLE COLUMN — Quick Links ===== */}
+            <nav aria-label="Footer navigation" className="min-w-0 lg:border-l lg:border-[#E2E8F0]/80 lg:pl-8">
+              <h3 className="font-display text-[1rem] font-bold tracking-[-0.01em] text-[#0B1020]">
+                Quick Links
+              </h3>
+              <span aria-hidden="true" className="mt-2 block h-[2.5px] w-7 rounded-full bg-[#20B8D0]" />
+
+              <ul className="mt-5 grid grid-cols-2 gap-x-4 gap-y-1.5">
+                {quickLinks.map(item => {
+                  const Icon = item.icon
+                  return (
+                    <li key={item.id}>
+                      <a
+                        href={`#${item.id}`}
+                        data-cursor="target"
+                        onClick={e => {
+                          e.preventDefault()
+                          scrollToId(item.id)
+                        }}
+                        className="group inline-flex min-h-[38px] items-center gap-2.5 rounded-[10px] px-1.5 text-[0.88rem] font-medium text-[#526079] transition-colors duration-200 hover:text-[#0B1020] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20B8D0]"
+                      >
+                        <Icon
+                          size={15}
+                          strokeWidth={1.7}
+                          aria-hidden="true"
+                          className="shrink-0 text-[#64748B] transition-colors duration-200 group-hover:text-[#20B8D0]"
+                        />
+                        <span>{item.label}</span>
+                      </a>
+                    </li>
+                  )
+                })}
+                <li>
+                  <a
+                    href="/resume.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-cursor="target"
+                    className="group inline-flex min-h-[38px] items-center gap-2.5 rounded-[10px] px-1.5 text-[0.88rem] font-medium text-[#526079] transition-colors duration-200 hover:text-[#0B1020] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20B8D0]"
+                  >
+                    <FileText
+                      size={15}
+                      strokeWidth={1.7}
+                      aria-hidden="true"
+                      className="shrink-0 text-[#64748B] transition-colors duration-200 group-hover:text-[#20B8D0]"
+                    />
+                    <span>Resume</span>
+                  </a>
+                </li>
+              </ul>
+            </nav>
+
+            {/* ===== RIGHT COLUMN — Connect with Me + Paper Plane + CTA ===== */}
+            <div className="relative min-w-0 lg:border-l lg:border-[#E2E8F0]/80 lg:pl-8">
+              {/* Decorative paper plane + looping flight trail */}
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 110 76"
+                fill="none"
+                className="pointer-events-none absolute -right-1 -top-1 hidden h-16 w-24 sm:block"
+              >
+                <path
+                  d="M8 68C28 60 40 44 33 34C27 26 16 33 22 42C29 52 54 44 78 24"
+                  stroke="#94A3B8"
+                  strokeOpacity="0.45"
+                  strokeWidth="1.4"
+                  strokeDasharray="4 4"
+                  strokeLinecap="round"
+                />
+                <path d="M74 20L104 10L89 36L84 25L74 20Z" fill="#38BDF8" />
+                <path d="M84 25L104 10L80 22L84 25Z" fill="#0284C7" fillOpacity="0.35" />
+              </svg>
+
+              <h3 className="font-display text-[1rem] font-bold tracking-[-0.01em] text-[#0B1020]">
+                Connect with Me
+              </h3>
+              <span aria-hidden="true" className="mt-2 block h-[2.5px] w-7 rounded-full bg-[#20B8D0]" />
+              <p className="mt-3 text-[0.86rem] text-[#526079]">
+                Let&apos;s build something great together.
+              </p>
+
+              <div className="mt-4 flex flex-wrap items-center gap-2.5">
+                {connectLinks.map(s => (
+                  <a
+                    key={s.label}
+                    href={s.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-cursor="target"
+                    aria-label={s.label}
+                    title={s.label}
+                    className="grid h-10 w-10 place-items-center rounded-[12px] border border-[#E2E8F0] bg-white shadow-[0_2px_8px_rgba(15,23,42,0.06),0_1px_2px_rgba(15,23,42,0.04)] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#cbd5e1] hover:shadow-[0_6px_16px_rgba(15,23,42,0.10)]"
+                  >
+                    {s.icon}
+                  </a>
+                ))}
+                <button
+                  type="button"
+                  onClick={copyPortfolioLink}
+                  data-cursor="target"
+                  aria-label={linkCopied ? 'Portfolio link copied' : 'Copy portfolio link'}
+                  title={linkCopied ? 'Link copied!' : 'Copy portfolio link'}
+                  className="footer-link-btn"
+                >
+                  {linkCopied ? (
+                    <Check size={17} strokeWidth={2} aria-hidden="true" className="text-[#07875B]" />
+                  ) : (
+                    <Link2 size={18} strokeWidth={1.8} aria-hidden="true" />
+                  )}
+                </button>
+              </div>
+
+              <a
+                href="#contact"
+                onClick={e => {
+                  e.preventDefault()
+                  scrollToId('contact')
+                }}
+                data-cursor="target"
+                className="footer-cta-btn group mt-5"
+              >
+                <Send
+                  size={15}
+                  strokeWidth={1.8}
+                  aria-hidden="true"
+                  className="text-[#20B8D0] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                />
+                <span>Get in Touch</span>
+                <ArrowRight
+                  size={15}
+                  strokeWidth={1.8}
+                  aria-hidden="true"
+                  className="transition-transform duration-200 group-hover:translate-x-1"
+                />
+              </a>
             </div>
           </div>
         </div>
+      </div>
 
-        {/* ---- Colophon — mono, tabular ---- */}
-        <div className="mt-12 flex flex-col gap-3 border-t border-[color:var(--line)] pt-6 text-data tabular-nums text-[color:var(--ink-faint)] sm:flex-row sm:items-center sm:justify-between">
-          <p>© {year} Mohan S. All rights reserved.</p>
-          <p>
-            Built with React 19 + Vite. Type: Bricolage Grotesque, Geist, Geist Mono, Instrument Serif.
-          </p>
+      {/* ===== FULL-WIDTH COLOPHON BAR ===== */}
+      <div className="w-full border-t border-[#E2E8F0] bg-white">
+        <div className="footer-inner flex flex-col gap-4 py-4 text-[0.8rem] text-[#526079] md:flex-row md:items-center md:justify-between">
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-2 tabular-nums">
+            <p>© {year} Mohan S. All rights reserved.</p>
+            <p className="inline-flex items-center gap-1.5">
+              <Code2 size={14} strokeWidth={1.7} aria-hidden="true" className="text-[#64748B]" />
+              <span>Built with React 19 + Vite</span>
+            </p>
+            <p className="inline-flex items-center gap-1.5">
+              <Layers size={14} strokeWidth={1.7} aria-hidden="true" className="text-[#64748B]" />
+              <span>Type: Bricolage Grotesque, Geist, Geist Mono, Instrument Serif.</span>
+            </p>
+          </div>
+
+          <button
+            type="button"
+            onClick={scrollToTop}
+            data-cursor="target"
+            aria-label="Back to top"
+            className="grid h-9 w-9 shrink-0 place-items-center self-end rounded-[10px] border border-[#20B8D0]/45 bg-[#F8FAFC] text-[#0B1020] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#20B8D0] hover:bg-[#E6F7FB] hover:text-[#0891b2] md:self-auto"
+          >
+            <ArrowUp size={15} strokeWidth={1.8} aria-hidden="true" />
+          </button>
         </div>
-      </Container>
+      </div>
     </footer>
   )
 }

@@ -25,7 +25,7 @@ export default function Experience() {
           label="EXPERIENCE"
           id="experience-heading"
           title={['Where the ', <span className="serif-italic">reps</span>, ' came from.']}
-          lede="Cross-platform engineering across US and Pakistan teams since 2022, the client work that built the habits behind the open-source projects above."
+          lede="SaaS entrepreneurship, freelance mobile and web delivery, and internship engineering across React.js, Flutter, Node.js, and MongoDB."
         />
 
         <div className="mt-12 grid gap-12 lg:mt-16 lg:grid-cols-12 lg:gap-x-14 lg:gap-y-0">

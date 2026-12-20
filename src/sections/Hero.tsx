@@ -1,52 +1,25 @@
-import { lazy, Suspense, useEffect, useRef, useState } from 'react'
+import { useRef } from 'react'
 import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion'
 import { ArrowDown, ArrowRight, Code2, Download, Layers, Monitor, Smartphone } from 'lucide-react'
 import { GithubIcon, LinkedinIcon, XIcon, InstagramIcon } from '../components/SocialIcons'
-import LocalTime from '../components/LocalTime'
 import { Container } from '../components/ui'
 import { scrollToId } from '../lib/smoothScroll'
 
-/* Three.js hero layer is dark-only, gated, and lazy — never on the light
- * default, on touch, on reduced-motion, or on low-RAM devices (see gate). */
-const HeroAmbient = lazy(() => import('../components/HeroAmbient'))
-
 const ease = [0.23, 1, 0.32, 1] as const
 
-/* Honest, repo-verifiable proof — the solo open-source body of work. */
+/* Honest, resume-verifiable proof. */
 const proof = [
-  { value: '12', label: 'open-source projects' },
-  { value: '2', label: 'npm packages' },
-  { value: '3', label: 'live demos' },
+  { value: '5+', label: 'mobile & web apps' },
+  { value: '4', label: 'internship builds' },
+  { value: '8.54', label: 'B.E. CSE CGPA' },
 ]
 
 const socials = [
-  { href: 'https://github.com/Mohan-S',     icon: <GithubIcon size={16} />,    label: 'GitHub' },
-  { href: 'https://linkedin.com/in/MohanS', icon: <LinkedinIcon size={16} />,  label: 'LinkedIn' },
-  { href: 'https://x.com/MohanS',           icon: <XIcon size={14} />,         label: 'X' },
-  { href: 'https://instagram.com/MohanS',   icon: <InstagramIcon size={16} />, label: 'Instagram' },
+  { href: 'https://github.com/debugmode06',   icon: <GithubIcon size={21} colored />,    label: 'GitHub' },
+  { href: 'https://linkedin.com/in/mohans06', icon: <LinkedinIcon size={19} colored />,  label: 'LinkedIn' },
+  { href: 'https://x.com/mohans06',           icon: <XIcon size={18} colored />,         label: 'X' },
+  { href: 'https://instagram.com/mohans06',   icon: <InstagramIcon size={20} colored />, label: 'Instagram' },
 ]
-
-/* WebGL eligibility gate (perf): dark theme + fine pointer + motion allowed
- * + adequate RAM. Re-checked on theme change via the data-theme observer. */
-function useShaderEligible(): boolean {
-  const reduceMotion = useReducedMotion()
-  const [eligible, setEligible] = useState(false)
-  useEffect(() => {
-    if (reduceMotion || typeof window === 'undefined' || !window.matchMedia) return
-    const check = () => {
-      const capable = window.matchMedia('(min-width: 768px) and (hover: hover) and (pointer: fine)').matches
-      const dark = document.documentElement.getAttribute('data-theme') === 'dark'
-      const mem = (navigator as Navigator & { deviceMemory?: number }).deviceMemory
-      const enoughRam = mem === undefined || mem >= 4
-      setEligible(capable && dark && enoughRam)
-    }
-    check()
-    const obs = new MutationObserver(check)
-    obs.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] })
-    return () => obs.disconnect()
-  }, [reduceMotion])
-  return eligible
-}
 
 function CharReveal({ text, baseDelay = 0, italic = false }: { text: string; baseDelay?: number; italic?: boolean }) {
   return (
@@ -61,7 +34,6 @@ function CharReveal({ text, baseDelay = 0, italic = false }: { text: string; bas
 }
 
 export default function Hero() {
-  const shaderOn = useShaderEligible()
   const reduceMotion = useReducedMotion()
   const ref = useRef<HTMLElement>(null)
 
@@ -74,50 +46,47 @@ export default function Hero() {
       id="hero"
       ref={ref}
       aria-label="Introduction"
-      className="relative isolate overflow-hidden"
+      className="relative isolate"
       style={{ paddingTop: 'calc(var(--section-y-hero) + 1rem)', paddingBottom: 'var(--section-y-hero)' }}
     >
       <Container className="hero-container">
-        <div className="grid items-center gap-10 lg:grid-cols-[1.12fr_0.88fr] lg:gap-14">
+        <div className="hero-grid">
           {/* ---- Left: type (leads on every screen) ---- */}
-          <div className="relative z-[1]">
+          <div className="hero-copy relative z-[1] min-w-0">
             <motion.div
               initial={{ opacity: 0, y: -8 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, ease }}
-              className="flex flex-wrap items-center gap-x-4 gap-y-2"
+              className="flex flex-col items-start gap-2"
             >
-              <LocalTime />
-              <span className="inline-flex items-center gap-2 font-mono text-eyebrow uppercase tracking-[0.16em] text-[color:var(--ink-faint)]">
-                <span aria-hidden="true" className="relative h-1.5 w-1.5 rounded-full bg-[color:var(--ok)] before:absolute before:inset-0 before:animate-pulse-ring before:rounded-full before:bg-[color:var(--ok)]" />
-                Open to work
+              <span className="inline-flex items-start gap-2 font-mono text-eyebrow uppercase tracking-[0.16em] text-[color:var(--ink-faint)]">
+                <span aria-hidden="true" className="relative mt-[0.2rem] h-1.5 w-1.5 shrink-0 rounded-full bg-[color:var(--ok)] before:absolute before:inset-0 before:animate-pulse-ring before:rounded-full before:bg-[color:var(--ok)]" />
+                <span>Coimbatore · India · Open to work</span>
               </span>
+              <p className="inline-flex items-start gap-2 font-mono text-eyebrow uppercase tracking-[0.16em] text-[color:var(--ink-faint)]">
+                <span aria-hidden="true" className="mt-[0.2rem] h-1.5 w-1.5 shrink-0 rounded-full bg-[color:var(--ok)]" />
+                <span>Full-Stack Developer · Mobile Developer · UI/UX Designer</span>
+              </p>
             </motion.div>
 
-            <p className="mt-2 inline-flex items-center gap-2 font-mono text-eyebrow uppercase tracking-[0.16em] text-[color:var(--ink-faint)]">
-              <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-[color:var(--ok)]" />
-              Senior Full-Stack Product Engineer · Lahore, PK
-            </p>
-
             <h1
-              aria-label="Mohan S — Senior Full-Stack Product Engineer"
-              className="hero-name mt-4 text-mega text-[color:var(--ink)]"
+              aria-label="Mohan S — Full-Stack Developer, Mobile Developer and UI/UX Designer"
+              className="hero-name mt-3 text-mega text-[color:var(--ink)]"
             >
-              <span aria-hidden="true" className="block">
+              <span aria-hidden="true" className="block whitespace-nowrap">
                 <CharReveal text="Mohan" />
               </span>
-              <span aria-hidden="true" className="block text-[color:var(--ink)]">
+              <span aria-hidden="true" className="-mt-[0.06em] block whitespace-nowrap text-[color:var(--ink)]">
                 <CharReveal text="S" baseDelay={0.26} italic />
-                <span className="char serif-italic text-[color:var(--accent-strong)]" style={{ animationDelay: '0.56s' }}>.</span>
+                <span className="char serif-italic text-[color:var(--accent-strong)]" style={{ animationDelay: '0.4s' }}>.</span>
               </span>
             </h1>
 
-            <p className="reveal-mask mt-6 block max-w-[60ch] text-lede text-[color:var(--ink-muted)]">
-              <span style={{ animationDelay: '0.5s' }}>
-                I build the whole stack, not one layer of it. A cross-platform{' '}
-                <span className="serif-italic text-[color:var(--ink)]">framework</span>, a self-training{' '}
-                <span className="serif-italic text-[color:var(--ink)]">LLM</span>, a published component
-                library, and the apps that run on them. Solo, open-source, shipping.
+            <p className="reveal-mask mt-5 block max-w-[58ch] text-lede text-[color:var(--ink-muted)]">
+              <span style={{ animationDelay: '0.45s' }}>
+                Full-Stack Developer experienced in developing responsive web and mobile
+                applications using React.js, Flutter, Node.js, Express.js, and MongoDB. Freelance
+                developer and SaaS founder building scalable products from UI/UX to deployment.
               </span>
             </p>
 
@@ -125,10 +94,10 @@ export default function Hero() {
               initial={{ opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.5, ease }}
-              className="mt-9 flex flex-wrap items-center gap-3"
+              className="mt-8 flex flex-wrap items-center gap-3"
             >
               <a href="#work" data-cursor="target" onClick={e => { e.preventDefault(); scrollToId('work') }} className="btn-primary group">
-                View the work
+                View my work
                 <ArrowRight size={18} strokeWidth={1.5} aria-hidden="true" className="transition-transform duration-200 group-hover:translate-x-1" />
               </a>
               <a href="/resume.pdf" download data-cursor="target" className="btn-ghost">
@@ -142,7 +111,7 @@ export default function Hero() {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.7, delay: 0.7, ease }}
-              className="mt-9 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-[color:var(--line)] pt-6"
+              className="mt-9 flex flex-wrap items-center gap-x-5 gap-y-4 border-t border-[color:var(--line)] pt-6"
             >
               {proof.map(p => (
                 <span key={p.label} className="flex items-baseline gap-2">
@@ -150,8 +119,8 @@ export default function Hero() {
                   <span className="text-small text-[color:var(--ink-faint)]">{p.label}</span>
                 </span>
               ))}
-              <span aria-hidden="true" className="hidden h-3 w-px bg-[color:var(--line-strong)] sm:block" />
-              <ul className="flex items-center gap-2">
+              <span aria-hidden="true" className="hidden h-3 w-px bg-[color:var(--line-strong)] xl:block" />
+              <ul className="flex items-center gap-2.5">
                 {socials.map(s => (
                   <li key={s.label}>
                     <a
@@ -160,7 +129,7 @@ export default function Hero() {
                       rel="noopener noreferrer"
                       data-cursor="target"
                       aria-label={s.label}
-                      className="grid h-9 w-9 place-items-center rounded-[var(--r-sm)] border border-[color:var(--line)] text-[color:var(--ink-muted)] transition-colors duration-200 hover:border-[color:var(--accent)] hover:text-[color:var(--accent-strong)]"
+                      className="grid h-10 w-10 place-items-center rounded-[12px] border border-[#e5e7eb] bg-white shadow-[0_2px_8px_rgba(15,23,42,0.06),0_1px_2px_rgba(15,23,42,0.04)] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#d1d5db] hover:shadow-[0_6px_16px_rgba(15,23,42,0.10)]"
                     >
                       {s.icon}
                     </a>
@@ -172,55 +141,72 @@ export default function Hero() {
 
           {/* ---- Right: portrait, soft geometry, and floating role labels. ---- */}
           <div className="hero-portrait">
-            <motion.div aria-hidden="true" style={{ y: reduceMotion ? 0 : atmoY }} className="absolute inset-0">
-              <div className="grid-bg absolute inset-0 opacity-60 [mask-image:radial-gradient(ellipse_at_center,#000_30%,transparent_72%)]" />
-              <div
-                className="ambient-glow top-[10%] left-[15%] h-[60%] w-[70%]"
-                style={{ background: 'radial-gradient(circle, var(--accent-glow), transparent 65%)' }}
-              />
-              {shaderOn && (
-                <Suspense fallback={null}>
-                  <div className="hero-shader-layer absolute inset-0 overflow-hidden opacity-60 mix-blend-screen [mask-image:radial-gradient(ellipse_at_center,#000_45%,transparent_80%)]">
-                    <HeroAmbient />
-                  </div>
-                </Suspense>
-              )}
-            </motion.div>
+            <div className="hero-portrait-stage">
+              <motion.div aria-hidden="true" style={{ y: reduceMotion ? 0 : atmoY }} className="absolute inset-0">
+                <div className="hero-portrait-grid grid-bg absolute inset-0 opacity-75 [mask-image:radial-gradient(ellipse_at_center,#000_36%,transparent_78%)]" />
+                <div
+                  className="ambient-glow top-[10%] left-[18%] h-[62%] w-[68%]"
+                  style={{ background: 'radial-gradient(circle, var(--accent-glow), transparent 65%)' }}
+                />
+              </motion.div>
 
-            <img
-              className="hero-portrait-image"
-              src="/image/Casual%20Maroon%20Shirt%20Portrait%20Cutout.png"
-              alt="Mohan S wearing a maroon shirt"
-              width={1074}
-              height={1473}
-              fetchPriority="high"
-              decoding="async"
-            />
-            <span className="hero-spark" aria-hidden="true" />
+              {/* CSS cyan rounded rectangle behind portrait */}
+              <div className="hero-portrait-backdrop" aria-hidden="true" />
 
-            <div className="hero-role hero-role-full">
-              <span className="hero-role-icon"><Code2 size={20} aria-hidden="true" /></span>
-              <span>Full-Stack<br />Developer</span>
+              {/* Back half of white elliptical orbit (behind shoulder/sleeve) */}
+              <div className="hero-orbit hero-orbit-back" aria-hidden="true" />
+
+              {/* Portrait cutout — centered, object-contain, hands & torso visible */}
+              <div className="hero-portrait-cutout">
+                <img
+                  className="hero-portrait-image"
+                  src="/image/Casual%20Maroon%20Shirt%20Portrait%20Cutout.png"
+                  alt="Mohan S wearing a maroon shirt"
+                  width={1074}
+                  height={1473}
+                  fetchPriority="high"
+                  decoding="async"
+                />
+              </div>
+
+              {/* Front half of white elliptical orbit (sweeping across lower torso) */}
+              <div className="hero-orbit hero-orbit-front" aria-hidden="true" />
+
+              {/* Three small teal decorative strokes upper-left of head */}
+              <div className="hero-spark-group" aria-hidden="true">
+                <span className="hero-spark-stroke hero-spark-1" />
+                <span className="hero-spark-stroke hero-spark-2" />
+                <span className="hero-spark-stroke hero-spark-3" />
+              </div>
+
+              <div className="hero-role hero-role-full">
+                <span className="hero-role-icon"><Code2 size={18} strokeWidth={1.9} aria-hidden="true" /></span>
+                <span>Full-Stack<br />Developer</span>
+              </div>
+
+              <div className="hero-role-stack">
+                <div className="hero-role">
+                  <span className="hero-role-icon"><Smartphone size={16} strokeWidth={1.9} aria-hidden="true" /></span>
+                  <span>Mobile Developer</span>
+                </div>
+                <div className="hero-role">
+                  <span className="hero-role-icon"><Monitor size={16} strokeWidth={1.9} aria-hidden="true" /></span>
+                  <span>UI/UX Designer</span>
+                </div>
+                <div className="hero-role">
+                  <span className="hero-role-icon"><Layers size={16} strokeWidth={1.9} aria-hidden="true" /></span>
+                  <span>Product Builder</span>
+                </div>
+              </div>
+
+              <div className="hero-availability">
+                <span aria-hidden="true" />
+                Available for Work
+              </div>
+              <p className="hero-portrait-caption">
+                // THE PAGE IS THE PORTFOLIO
+              </p>
             </div>
-            <div className="hero-role hero-role-mobile">
-              <span className="hero-role-icon"><Smartphone size={18} aria-hidden="true" /></span>
-              <span>Mobile Developer</span>
-            </div>
-            <div className="hero-role hero-role-design">
-              <span className="hero-role-icon"><Monitor size={18} aria-hidden="true" /></span>
-              <span>UI/UX Designer</span>
-            </div>
-            <div className="hero-role hero-role-product">
-              <span className="hero-role-icon"><Layers size={18} aria-hidden="true" /></span>
-              <span>Product Builder</span>
-            </div>
-            <div className="hero-availability">
-              <span aria-hidden="true" />
-              Available for Work
-            </div>
-            <p className="hero-portrait-caption">
-              // the page is the portfolio
-            </p>
           </div>
         </div>
 

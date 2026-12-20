@@ -17,13 +17,12 @@ import { Reveal } from '../components/Kinetic'
 
 /* Layer order, top of the stack to the surface, with editorial relabels. */
 const layers: { category: string; label: string }[] = [
-  { category: 'Core', label: 'Core engineering' },
-  { category: 'Systems', label: 'Systems & tooling' },
-  { category: 'AI', label: 'AI / ML' },
+  { category: 'Core', label: 'Languages & core' },
+  { category: 'Web', label: 'Frontend web' },
   { category: 'Mobile', label: 'Mobile' },
-  { category: 'Backend', label: 'Backend & infra' },
-  { category: 'Web', label: 'Web' },
-  { category: 'Design', label: 'Design & craft' },
+  { category: 'Backend', label: 'Backend & database' },
+  { category: 'Design', label: 'UI/UX & tools' },
+  { category: 'Systems', label: 'Concepts & workflow' },
 ]
 
 export default function Stack() {
@@ -34,7 +33,7 @@ export default function Stack() {
           index="02"
           label="STACK"
           title={['Everything I ', <span key="ship" className="serif-italic">ship with.</span>]}
-          lede="The actual tools behind the projects above, grouped by where they live in the stack. Not a tag cloud."
+          lede="The languages, frameworks, databases, and design tools behind my web, mobile, and SaaS builds."
           id="stack-heading"
         />
 

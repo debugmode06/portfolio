@@ -24,13 +24,13 @@ export default function About() {
           className="thesis mt-6 text-display text-[color:var(--ink)]"
         >
           {[
-            'I build the whole stack, not one slice of it. The ',
-            <span key="framework" className="serif-italic text-[color:var(--ink)]">framework</span>,
-            ' underneath, the ',
-            <span key="model" className="serif-italic text-[color:var(--ink)]">model</span>,
-            ' inside, the design system around it, and the app on top. Everything here is solo and open-source: my idea, my design, my code. The part I care about most is the part most demos skip, whether it still works in ',
-            <span key="month-six" className="serif-italic text-[color:var(--ink)]">month six</span>,
-            '.',
+            'I build across the stack—responsive ',
+            <span key="web" className="serif-italic text-[color:var(--ink)]">web apps</span>,
+            ', cross-platform ',
+            <span key="mobile" className="serif-italic text-[color:var(--ink)]">mobile</span>,
+            ' experiences, and scalable APIs. From freelance client builds to founding my own ',
+            <span key="saas" className="serif-italic text-[color:var(--ink)]">SaaS startup</span>,
+            ', I ship clean, user-focused software end to end.',
           ]}
         </KineticText>
 
@@ -39,9 +39,9 @@ export default function About() {
           delay={0.1}
           className="mx-auto mt-8 max-w-[60ch] text-lede text-[color:var(--ink-muted)]"
         >
-          Senior full-stack product engineer in Lahore, Pakistan. I work in TypeScript end to end:
-          React and Next.js on the web, React Native on mobile, Node and Python underneath, with an
-          AI workflow of custom-trained Claude agents that earns its seat.
+          Full-Stack Developer, Mobile &amp; Web Developer, and UI/UX Designer based in Coimbatore,
+          India. Proficient in JavaScript, Dart, React.js, Flutter, Node.js, Express.js, MongoDB,
+          RESTful APIs, and Agile software development.
         </Reveal>
 
         <Reveal delay={0.16} className="mt-9">

@@ -1,5 +1,4 @@
-import { lazy, Suspense, useCallback, useEffect, useState } from 'react'
-import { useTheme } from './hooks/useTheme'
+import { lazy, Suspense, useEffect, useState } from 'react'
 import { useSmoothScroll } from './hooks/useSmoothScroll'
 import Navbar from './components/NavBar'
 import ScrollProgress from './components/ScrollProgress'
@@ -18,7 +17,6 @@ import Footer from './sections/Footer'
 const CommandPalette = lazy(() => import('./components/CommandPalette'))
 
 export default function App() {
-  const { theme, toggle, setOrigin } = useTheme()
   const [paletteOpen, setPaletteOpen] = useState(false)
 
   /* Inertial smooth scroll (Lenis). Disabled under reduced-motion in the hook. */
@@ -60,20 +58,12 @@ export default function App() {
     return () => window.clearTimeout(id)
   }, [])
 
-  const handleThemeToggle = useCallback(
-    (e?: React.MouseEvent) => {
-      if (e && typeof e.clientX === 'number') setOrigin(e.clientX, e.clientY)
-      toggle()
-    },
-    [setOrigin, toggle],
-  )
-
   return (
     <>
       <a href="#main" className="skip-link">Skip to content</a>
       <MagneticCursor />
       <ScrollProgress />
-      <Navbar theme={theme} onToggleTheme={handleThemeToggle} onOpenPalette={() => setPaletteOpen(true)} />
+      <Navbar onOpenPalette={() => setPaletteOpen(true)} />
 
       <main id="main">
         <Hero />
@@ -88,7 +78,7 @@ export default function App() {
 
         {/* The single marquee (device #4) — a capabilities ribbon. */}
         <div className="border-y border-[color:var(--line)]">
-          <BigMarquee items={['Frameworks', 'LLMs', 'Component libraries', 'On-device ML', 'Full-stack apps']} speed={42} />
+          <BigMarquee items={['React.js', 'Flutter & Dart', 'Node.js & Express', 'MongoDB', 'UI/UX Design']} speed={42} />
         </div>
 
         <div className="cv-auto"><Process /></div>
@@ -102,8 +92,6 @@ export default function App() {
         <CommandPalette
           open={paletteOpen}
           onClose={() => setPaletteOpen(false)}
-          theme={theme}
-          onToggleTheme={() => handleThemeToggle()}
         />
       </Suspense>
     </>

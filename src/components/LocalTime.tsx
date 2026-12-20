@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 
 /**
- * Live local time in Asia/Karachi (Mohan's timezone). A signal that the
+ * Live local time in Asia/Kolkata (Mohan's timezone). A signal that the
  * person on the other end is real, awake, and reachable. Updates every 30s
  * to keep the DOM cost negligible.
  */
@@ -17,15 +17,15 @@ export default function LocalTime() {
     hour: '2-digit',
     minute: '2-digit',
     hour12: false,
-    timeZone: 'Asia/Karachi',
+    timeZone: 'Asia/Kolkata',
   }).format(now)
 
-  // Working-hours indicator — 09:00–22:00 PKT counts as "online"
+  // Working-hours indicator — 09:00–22:00 IST counts as "online"
   const hour = Number(
     new Intl.DateTimeFormat('en-US', {
       hour: '2-digit',
       hour12: false,
-      timeZone: 'Asia/Karachi',
+      timeZone: 'Asia/Kolkata',
     }).format(now),
   )
   const online = hour >= 9 && hour < 22
@@ -40,7 +40,7 @@ export default function LocalTime() {
         }}
       />
       <span className="uppercase tracking-[0.16em]">
-        Lahore · {time} PKT
+        Coimbatore · {time} IST
       </span>
     </span>
   )

@@ -1,23 +1,16 @@
 /* TEAM */
-  Senior Full-Stack Product Engineer: Mohan S
-  Contact:    MohanS [at] gmail.com
-  GitHub:     @Mohan-S
-  Org:        github.com/mindees
-  LinkedIn:   /in/MohanS
-  From:       Lahore, Pakistan
-  Open to:    full-time, freelance, consulting (remote, worldwide)
+  Full-Stack Developer: Mohan S
+  Contact:    Mohan_s06 [at] outlook.com
+  GitHub:     @debugmode06
+  LinkedIn:   /in/mohans06
+  From:       Coimbatore, Tamil Nadu, India
+  Open to:    full-time, freelance, project collaborations
 
 /* SITE */
-  Last update:  2026/06
+  Last update:  2026/11
   Language:     English
   Standards:    HTML5, CSS3, ES2024, WCAG 2.2 AA, View Transitions API
   Components:   React 19 (Compiler), TypeScript (strict), Tailwind v4
   Motion:       Framer Motion, Lenis smooth scroll, Three.js (lazy, dark-only)
   Build:        Vite 8 + Rolldown
-  Hosting:      GitHub Pages
   Fonts:        Bricolage Grotesque, Geist, Geist Mono, Instrument Serif (self-hosted)
-
-/* THANKS */
-  Open source: Vite, React, Framer Motion, Lenis, Three.js, Lucide.
-
-  Built solo, with restraint, in Lahore.

@@ -36,7 +36,7 @@ export default function Process() {
           index="03"
           label="PROCESS"
           title={['From idea to ', <span key="shipped" className="serif-italic">shipped.</span>]}
-          lede="No surprises in the middle. The same discipline behind a framework, a model, and an app."
+          lede="No surprises in the middle. The same Agile discipline behind my client builds, internship projects, and SaaS platform."
           id="process-heading"
         />
 

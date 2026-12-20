@@ -13,39 +13,39 @@ export const processSteps: ProcessStep[] = [
     index: '01',
     title: 'Frame',
     body:
-      'Before code, the question. I find the real problem (the one users feel, not the one the brief describes) and surface the hard constraints early so they shape the architecture instead of the bug list.',
-    artifacts: ['Problem statement', 'Constraint map', 'Success metrics'],
+      'Before code, the question. I find the real problem users and stakeholders face and surface constraints early so they shape the product design and workflow instead of turning into late rework.',
+    artifacts: ['Problem statement', 'User flows', 'Sprint goals'],
   },
   {
     id: 'architect',
     index: '02',
-    title: 'Architect',
+    title: 'Design & Architect',
     body:
-      'A typed, modular foundation with predictable state and clear seams: the kind of structure a framework, an LLM, and a mobile app can all share. Decisions get written down so the system survives past month six.',
-    artifacts: ['Module map', 'Typed boundaries', 'Performance budget'],
+      'Wireframes in Figma paired with a modular full-stack foundation—clean RESTful APIs, MongoDB schemas, and role-based access designed so web and Flutter apps share predictable data.',
+    artifacts: ['Figma prototypes', 'REST API map', 'MongoDB schema'],
   },
   {
     id: 'build',
     index: '03',
     title: 'Build',
     body:
-      'Vertical slices over horizontal layers. The first PR is something you can touch (a feed, a chat, a training loop), not a folder of utils. Ship daily, review continuously, refactor on the third pass.',
-    artifacts: ['Vertical-slice MVP', 'Design system', 'Test harness'],
+      'Agile vertical slices across React.js, Flutter, Node.js, and Express.js. Reusable components, authentication, and CRUD workflows shipped incrementally in Scrum sprints.',
+    artifacts: ['React.js & Flutter UI', 'Express.js APIs', 'Reusable components'],
   },
   {
     id: 'ship',
     index: '04',
-    title: 'Ship',
+    title: 'Test & Ship',
     body:
-      'CI that enforces the budget, env-aware builds, signed releases, OTA where it fits. Deployments that used to take a day take ten minutes, and stop failing the way they used to.',
-    artifacts: ['CI/CD pipeline', 'Crash + perf telemetry', 'Release playbook'],
+      'End-to-end API verification in Postman, cross-device debugging, and clean Git/GitHub releases—delivering responsive web and mobile products ready for real users.',
+    artifacts: ['Postman API checks', 'Cross-device QA', 'GitHub releases'],
   },
   {
     id: 'measure',
     index: '05',
-    title: 'Measure',
+    title: 'Iterate',
     body:
-      'Cold-start, frame drops, crash-free sessions, retention, eval scores. Numbers I can defend in a roadmap meeting, and if something regresses, the dashboard tells us before users do.',
-    artifacts: ['Perf budgets', 'Crash-free %', 'Eval gates'],
+      'Gather real client and user feedback, refine performance and code maintainability, and evolve features with each sprint.',
+    artifacts: ['Client feedback', 'UI polish', 'Sprint retrospectives'],
   },
 ]

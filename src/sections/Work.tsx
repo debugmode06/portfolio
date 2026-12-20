@@ -256,8 +256,8 @@ function ReelIntro({
       </h2>
 
       <p className="mt-5 max-w-[42ch] text-lede text-[color:var(--ink-muted)]">
-        Eight flagship builds, every claim grounded in a public repository. A framework, a
-        self-training LLM, a published library, on-device ML, and the apps that run on them.
+        Selected SaaS, web, and mobile platforms built with React.js, Flutter, Node.js, and
+        MongoDB—designed for real-world workflows and role-based scale.
       </p>
 
       {variant === 'reel' ? (
@@ -412,7 +412,7 @@ function AlsoShipped({ onOpen }: { onOpen: (p: Project) => void }) {
 
         <Reveal delay={0.1}>
           <a
-            href="https://github.com/Mohan-S"
+            href="https://github.com/debugmode06"
             target="_blank"
             rel="noopener noreferrer"
             data-cursor="target"
@@ -500,15 +500,17 @@ export default function Work() {
         </div>
       )}
 
-      <motion.div
-        initial={{ opacity: 0, y: 18 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, margin: '-10% 0px -10% 0px' }}
-        transition={{ duration: 0.7, ease }}
-        style={{ paddingBlock: 'var(--section-y-tight)' }}
-      >
-        <AlsoShipped onOpen={setActiveModal} />
-      </motion.div>
+      {secondaryProjects.length > 0 && (
+        <motion.div
+          initial={{ opacity: 0, y: 18 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: '-10% 0px -10% 0px' }}
+          transition={{ duration: 0.7, ease }}
+          style={{ paddingBlock: 'var(--section-y-tight)' }}
+        >
+          <AlsoShipped onOpen={setActiveModal} />
+        </motion.div>
+      )}
 
       <ProjectModal project={activeModal} onClose={() => setActiveModal(null)} />
     </section>

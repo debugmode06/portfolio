@@ -2,137 +2,107 @@ import type { Experience, Education, Certification, Skill } from '../types'
 
 export const experience: Experience[] = [
   {
-    role: 'Senior Full-Stack / React Native Engineer',
-    company: '3STechLabs',
-    location: 'Remote, United States',
-    period: 'May 2024 – Present',
+    role: 'Founder & Full-Stack Developer — Dayflow.app',
+    company: 'Dayflow.app (SaaS Startup)',
+    location: 'Coimbatore, India',
+    period: '2026 – Present',
     current: true,
     bullets: [
-      'Ship production features across cross-platform React Native apps: biometric auth, real-time sync over Firebase and REST.',
-      'Led the UX pass that lifted user engagement 20% within two months of release.',
-      'Drove iOS and Android crash rates down by wiring Sentry into the standard debugging loop, so regressions were caught before users felt them.',
+      'Building an integrated SaaS ecosystem covering ERP, CRM, HRMS, and Education Management.',
+      'Developing modular solutions with role-based access, centralized workflows, and scalable architecture for growing organizations.',
     ],
   },
   {
-    role: 'Senior React Native Developer',
-    company: 'AppGlide Technologies',
-    location: 'Remote',
-    period: 'June 2023 – April 2024',
+    role: 'Frontend & Mobile Developer Intern',
+    company: 'Infygain Technologies',
+    location: 'Coimbatore, India',
+    period: '14 May 2026 – 15 June 2026',
     bullets: [
-      'Architected and led delivery of 3 production Expo apps now serving 50,000+ active users combined.',
-      'Mentored 4 junior engineers; cut team onboarding 40% by codifying modular standards into a working playbook.',
-      'Built the Fastlane CI/CD pipelines that took manual deployment errors down by 90%.',
-      'Shipped MVPs in 6–8 weeks by working directly with product and design, not around them.',
-      'Cut cold-start time 35% through lazy loading, image-pipeline tuning, and a navigation refactor.',
+      'Contributed to 4 real-world projects, developing cross-platform mobile features using Flutter and Dart and responsive web interfaces using React.js, HTML, CSS, and JavaScript.',
+      'Integrated RESTful APIs, authentication, and CRUD operations; improved code maintainability through reusable components, debugging, and testing.',
     ],
   },
   {
-    role: 'React Native Developer',
-    company: 'TechNova Solutions Inc.',
-    location: 'Remote, United States',
-    period: 'February 2022 – April 2023',
+    role: 'Freelance Mobile & Web Developer',
+    company: 'Independent Contractor',
+    location: 'Remote · Coimbatore, India',
+    period: '2024 – Present',
+    current: true,
     bullets: [
-      'Rewrote the data-fetching layer with async Firebase caching, which lifted overall app performance 25%.',
-      'Released multiple consumer apps to the App Store and Google Play with zero post-launch crashes.',
-      'Pulled my weight in Agile ceremonies and shipped features ahead of sprint commitments.',
-    ],
-  },
-  {
-    role: 'UI/UX & Graphic Designer (Part-Time)',
-    company: 'W3 Technologies',
-    location: 'Remote',
-    period: 'October 2021 – March 2023',
-    bullets: [
-      'Turned product requirements into responsive Figma and Adobe XD mockups for mobile-first surfaces.',
-      'Held visual consistency across the mobile component library in lockstep with the engineering team.',
+      'Delivered 5+ mobile and web applications using Flutter, React.js, and Node.js.',
+      'Developed client-focused solutions with responsive UI, REST API integration, scalable architecture, and MongoDB data management.',
     ],
   },
 ]
 
 export const education: Education[] = [
   {
-    degree: 'BSc Software Engineering',
-    institution: 'Riphah International University',
-    period: '2016 – 2021',
+    degree: 'B.E. in Computer Science and Engineering',
+    institution: 'Hindusthan Institute of Technology, Coimbatore',
+    period: 'Expected Graduation: 2028',
+    note: 'CGPA: 8.54',
   },
 ]
 
 export const certifications: Certification[] = [
   {
-    name: 'Mobile App Development (React Native)',
-    issuer: 'Azad Chaiwala Institute',
-    year: '2023 – 2024',
+    name: 'Python for Data Science',
+    issuer: 'NPTEL',
+    year: 'Elite · 73%',
   },
   {
-    name: 'Software Engineering Fundamentals',
-    issuer: 'Riphah International University',
-    year: '2021',
+    name: 'Cyber Security and Ethical Hacking',
+    issuer: 'CodTech IT Solutions',
+    year: 'Certified',
+  },
+  {
+    name: 'Introduction to Front-End Development',
+    issuer: 'Meta (Coursera)',
+    year: 'Certified',
+  },
+  {
+    name: 'Responsive Web Design',
+    issuer: 'freeCodeCamp',
+    year: 'Certified',
   },
 ]
 
-/* Skills — grouped to mirror the <Stack /> bento. Verified against the actual
- * stack used across the shipped open-source projects. `level` is unused in the
- * UI; kept for type back-compat. */
+/* Skills — sourced directly from resume.pdf and grouped by architectural layer. */
 export const skills: Skill[] = [
-  // Core engineering — every commit touches these.
-  { name: 'TypeScript (strict)', category: 'Core' },
-  { name: 'JavaScript (ES2024)', category: 'Core' },
-  { name: 'React 19', category: 'Core' },
-  { name: 'Node.js', category: 'Core' },
-  { name: 'Python', category: 'Core' },
+  // Languages & Core Concepts
+  { name: 'JavaScript', category: 'Core' },
+  { name: 'Dart', category: 'Core' },
+  { name: 'REST APIs', category: 'Core' },
+  { name: 'Authentication', category: 'Core' },
+  { name: 'CRUD', category: 'Core' },
 
-  // Web — Next.js + React + the kinetic layer.
-  { name: 'Next.js 16', category: 'Web' },
-  { name: 'React (Vite)', category: 'Web' },
-  { name: 'Tailwind v4', category: 'Web' },
-  { name: 'App Router / RSC', category: 'Web' },
-  { name: 'Framer Motion', category: 'Web' },
-  { name: 'Three.js / R3F', category: 'Web' },
+  // Frontend Web
+  { name: 'React.js', category: 'Web' },
+  { name: 'HTML5', category: 'Web' },
+  { name: 'CSS3', category: 'Web' },
+  { name: 'Responsive Web Design', category: 'Web' },
 
-  // Mobile — native bridges, animation, distribution.
-  { name: 'React Native', category: 'Mobile' },
-  { name: 'Expo SDK 56', category: 'Mobile' },
-  { name: 'Reanimated 4', category: 'Mobile' },
-  { name: 'Expo Router', category: 'Mobile' },
-  { name: 'New Architecture', category: 'Mobile' },
-  { name: 'FlashList v2', category: 'Mobile' },
-  { name: 'Unistyles v3', category: 'Mobile' },
-  { name: 'TFLite (on-device AI)', category: 'Mobile' },
+  // Mobile
+  { name: 'Flutter', category: 'Mobile' },
+  { name: 'Dart', category: 'Mobile' },
+  { name: 'Cross-Platform Apps', category: 'Mobile' },
 
-  // Backend & data — realtime, persistence, REST + RPC.
-  { name: 'Express', category: 'Backend' },
-  { name: 'Supabase + PostGIS', category: 'Backend' },
-  { name: 'MongoDB Atlas', category: 'Backend' },
-  { name: 'PostgreSQL', category: 'Backend' },
-  { name: 'Prisma + SQLite', category: 'Backend' },
-  { name: 'Firebase', category: 'Backend' },
-  { name: 'TanStack Query', category: 'Backend' },
-  { name: 'Zustand', category: 'Backend' },
+  // Backend & Database
+  { name: 'Node.js', category: 'Backend' },
+  { name: 'Express.js', category: 'Backend' },
+  { name: 'RESTful APIs', category: 'Backend' },
+  { name: 'MongoDB', category: 'Backend' },
 
-  // AI / ML — from training loops to inference.
-  { name: 'Transformers (MoE/MLA)', category: 'AI' },
-  { name: 'RAG (LanceDB)', category: 'AI' },
-  { name: 'PyTorch', category: 'AI' },
-  { name: 'transformers.js', category: 'AI' },
-  { name: 'RLHF (GRPO / DPO)', category: 'AI' },
-  { name: 'Groq / Ollama', category: 'AI' },
-  { name: 'Custom Claude agents', category: 'AI' },
-  { name: 'Prompt engineering', category: 'AI' },
-
-  // Systems & tooling — the deep end.
-  { name: 'Compilers', category: 'Systems' },
-  { name: 'Signals reactivity', category: 'Systems' },
-  { name: 'CRDTs', category: 'Systems' },
-  { name: 'Signed OTA', category: 'Systems' },
-  { name: 'Monorepos', category: 'Systems' },
-  { name: 'GitHub Actions', category: 'Systems' },
-  { name: 'EAS Build', category: 'Systems' },
-  { name: 'Vercel', category: 'Systems' },
-
-  // Design & craft.
+  // UI/UX & Tools
   { name: 'Figma', category: 'Design' },
-  { name: 'Pixel-perfect UI', category: 'Design' },
-  { name: 'Motion design', category: 'Design' },
-  { name: 'Accessibility (AA+)', category: 'Design' },
-  { name: 'Brand systems', category: 'Design' },
+  { name: 'UI/UX Design', category: 'Design' },
+  { name: 'Git', category: 'Design' },
+  { name: 'GitHub', category: 'Design' },
+  { name: 'Postman', category: 'Design' },
+
+  // Workflow & Concepts
+  { name: 'Agile', category: 'Systems' },
+  { name: 'Scrum', category: 'Systems' },
+  { name: 'Role-Based Access', category: 'Systems' },
+  { name: 'Scalable Architecture', category: 'Systems' },
 ]

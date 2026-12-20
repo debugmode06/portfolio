@@ -5,9 +5,7 @@ import {
   ExternalLink,
   FileText,
   Layers,
-  Moon,
   Search,
-  Sun,
 } from 'lucide-react'
 import { GithubIcon } from './SocialIcons'
 import { projects } from '../data/projects'
@@ -26,8 +24,6 @@ import { useModalA11y } from '../hooks/useModalA11y'
 interface CommandPaletteProps {
   open: boolean
   onClose: () => void
-  theme: 'dark' | 'light'
-  onToggleTheme: () => void
 }
 
 type CommandGroup = 'Navigate' | 'Projects' | 'Links' | 'Actions'
@@ -61,7 +57,7 @@ function subsequenceMatch(query: string, target: string): boolean {
 const GROUP_ORDER: CommandGroup[] = ['Navigate', 'Projects', 'Links', 'Actions']
 const ICON = 16
 
-export default function CommandPalette({ open, onClose, theme, onToggleTheme }: CommandPaletteProps) {
+export default function CommandPalette({ open, onClose }: CommandPaletteProps) {
   const [query, setQuery] = useState('')
   const [active, setActive] = useState(0)
   const panelRef = useRef<HTMLDivElement>(null)
@@ -72,8 +68,7 @@ export default function CommandPalette({ open, onClose, theme, onToggleTheme }: 
    * trap, Escape-to-close, and focus-restore to the opener all live in the hook. */
   useModalA11y(open, panelRef, onClose, { initialFocus: 'first' })
 
-  /* The full command set. Recomputed when the theme label/icon flips or the
-   * bound callbacks change; contents are otherwise static. */
+  /* The full command set. */
   const commands = useMemo<Command[]>(() => {
     const nav: Array<{ id: string; label: string; hint: string; keywords: string }> = [
       { id: 'about', label: 'About', hint: 'The thesis', keywords: 'about thesis intro' },
@@ -108,30 +103,20 @@ export default function CommandPalette({ open, onClose, theme, onToggleTheme }: 
         id: 'link-github',
         group: 'Links',
         label: 'GitHub',
-        hint: 'github.com/Mohan-S',
+        hint: 'github.com/debugmode06',
         icon: <GithubIcon size={ICON} />,
-        keywords: 'github code source repos Mohan',
-        href: 'https://github.com/Mohan-S',
-        external: true,
-      },
-      {
-        id: 'link-mindees',
-        group: 'Links',
-        label: 'mindees org',
-        hint: 'github.com/mindees',
-        icon: <GithubIcon size={ICON} />,
-        keywords: 'mindees org organization framework github',
-        href: 'https://github.com/mindees',
+        keywords: 'github code source repos debugmode06 Mohan',
+        href: 'https://github.com/debugmode06',
         external: true,
       },
       {
         id: 'link-linkedin',
         group: 'Links',
         label: 'LinkedIn',
-        hint: 'linkedin.com/in/MohanS',
+        hint: 'linkedin.com/in/mohans06',
         icon: <ExternalLink size={ICON} strokeWidth={1.5} aria-hidden="true" />,
-        keywords: 'linkedin profile social network',
-        href: 'https://linkedin.com/in/MohanS',
+        keywords: 'linkedin profile social network mohans06',
+        href: 'https://linkedin.com/in/mohans06',
         external: true,
       },
       {
@@ -151,29 +136,15 @@ export default function CommandPalette({ open, onClose, theme, onToggleTheme }: 
         id: 'action-email',
         group: 'Actions',
         label: 'Email',
-        hint: 'MohanS@gmail.com',
+        hint: 'Mohan_s06@outlook.com',
         icon: <ArrowRight size={ICON} strokeWidth={1.5} aria-hidden="true" />,
-        keywords: 'email mail contact hire message gmail',
-        href: 'mailto:MohanS@gmail.com',
-      },
-      {
-        id: 'action-theme',
-        group: 'Actions',
-        label: theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme',
-        hint: 'Toggle appearance',
-        icon:
-          theme === 'dark' ? (
-            <Sun size={ICON} strokeWidth={1.5} aria-hidden="true" />
-          ) : (
-            <Moon size={ICON} strokeWidth={1.5} aria-hidden="true" />
-          ),
-        keywords: 'theme toggle dark light appearance mode color',
-        run: onToggleTheme,
+        keywords: 'email mail contact hire message outlook',
+        href: 'mailto:Mohan_s06@outlook.com',
       },
     ]
 
     return [...navigate, ...projectCommands, ...links, ...actions]
-  }, [theme, onToggleTheme])
+  }, [])
 
   /* Filtered flat list (cursor math) + grouped view (render). */
   const results = useMemo(() => {

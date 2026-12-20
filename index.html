@@ -4,20 +4,16 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content="#070a12" media="(prefers-color-scheme: dark)" />
-    <meta name="theme-color" content="#f7f8fb" media="(prefers-color-scheme: light)" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#f7f8fb" />
     <meta name="format-detection" content="telephone=no, address=no, email=no" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
 
-    <!-- Apply saved/system theme before first paint (light is the default). -->
+    <!-- Light-only portfolio theme -->
     <script>
       (function () {
-        try {
-          var t = localStorage.getItem('theme');
-          var dark = t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches);
-          document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
-        } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+        try { localStorage.removeItem('theme'); } catch (e) {}
+        document.documentElement.setAttribute('data-theme', 'light');
       })();
     </script>
 
@@ -36,55 +32,52 @@
     <link rel="prefetch" href="/og-preview.png" as="image" type="image/png" />
 
     <!-- Primary SEO -->
-    <title>Mohan S — Senior Full-Stack Product Engineer | Frameworks, LLMs &amp; Apps</title>
-    <meta name="description" content="Mohan S, senior full-stack product engineer in Lahore, Pakistan. I build the whole stack: MindeesNative (a from-scratch cross-platform framework), MindeesAI (a self-training LLM in TypeScript), a published React Native component library, on-device ML, and full-stack apps with React, Next.js, React Native, Node and Python. 12 solo, open-source projects on GitHub. Open to full-time roles and freelance, remote, replies within 24h." />
+    <title>Mohan S — Full-Stack Developer | Mobile &amp; Web Developer | UI/UX Designer</title>
+    <meta name="description" content="Mohan S, Full-Stack Developer, Mobile &amp; Web Developer, and UI/UX Designer in Coimbatore, India. Experienced with React.js, Flutter, Dart, Node.js, Express.js, and MongoDB. Freelance developer and SaaS founder of Dayflow.app." />
     <meta name="author" content="Mohan S" />
-    <meta name="keywords" content="senior full-stack engineer, full-stack product engineer, senior software engineer, react native developer, next.js developer, react developer, typescript engineer, hire senior engineer, freelance software engineer, remote engineer, Mohan S, framework author, LLM engineer, AI engineer, on-device AI, machine learning engineer, Lahore software engineer, Pakistan software engineer, open-source developer, MindeesNative, MindeesAI, MindeesUI" />
+    <meta name="keywords" content="full-stack developer, mobile developer, web developer, UI/UX designer, react.js developer, flutter developer, dart developer, node.js developer, express.js, mongodb, rest apis, figma, agile, scrum, saas founder, dayflow.app, miraz, smart attendance system, dairylink, coimbatore developer, india software engineer, Mohan S" />
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
     <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large" />
 
-    <meta name="geo.region" content="PK-PB" />
-    <meta name="geo.placename" content="Lahore, Pakistan" />
-    <meta name="geo.position" content="31.5204;74.3587" />
+    <meta name="geo.region" content="IN-TN" />
+    <meta name="geo.placename" content="Coimbatore, Tamil Nadu, India" />
+    <meta name="geo.position" content="11.0168;76.9558" />
 
-    <link rel="canonical" href="https://Mohan-S.github.io/" />
-    <link rel="alternate" hreflang="en" href="https://Mohan-S.github.io/" />
-    <link rel="alternate" hreflang="x-default" href="https://Mohan-S.github.io/" />
+    <link rel="canonical" href="https://iam-mohan.web.app/" />
+    <link rel="alternate" hreflang="en" href="https://iam-mohan.web.app/" />
+    <link rel="alternate" hreflang="x-default" href="https://iam-mohan.web.app/" />
     <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
 
     <!-- Entity verification (rel=me) — links the person to their profiles so
          search + AI engines resolve "Mohan S" to one identity. -->
-    <link rel="me" href="https://github.com/Mohan-S" />
-    <link rel="me" href="https://linkedin.com/in/MohanS" />
-    <link rel="me" href="https://x.com/MohanS" />
-    <link rel="me" href="mailto:MohanS@gmail.com" />
-    <link rel="author" href="https://Mohan-S.github.io/#person" />
+    <link rel="me" href="https://github.com/debugmode06" />
+    <link rel="me" href="https://linkedin.com/in/mohans06" />
+    <link rel="me" href="mailto:Mohan_s06@outlook.com" />
+    <link rel="author" href="https://iam-mohan.web.app/#person" />
 
     <!-- Open Graph -->
-    <meta property="og:site_name" content="Mohan S — Senior Full-Stack Product Engineer" />
-    <meta property="og:title" content="Mohan S — Senior Full-Stack Product Engineer" />
-    <meta property="og:description" content="Most engineers pick a layer. I build all of them: a from-scratch cross-platform framework, a self-training LLM in TypeScript, a published component library, on-device ML, and full-stack apps. 12 solo, open-source projects. Open to full-time and freelance, remote." />
-    <meta property="og:image" content="https://Mohan-S.github.io/og-preview.png" />
-    <meta property="og:image:secure_url" content="https://Mohan-S.github.io/og-preview.png" />
+    <meta property="og:site_name" content="Mohan S — Full-Stack Developer" />
+    <meta property="og:title" content="Mohan S — Full-Stack Developer | Mobile &amp; Web Developer | UI/UX Designer" />
+    <meta property="og:description" content="Full-Stack Developer experienced in responsive web and mobile applications using React.js, Flutter, Node.js, Express.js, and MongoDB. Freelance developer and SaaS founder of Dayflow.app." />
+    <meta property="og:image" content="https://iam-mohan.web.app/og-preview.png" />
+    <meta property="og:image:secure_url" content="https://iam-mohan.web.app/og-preview.png" />
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Mohan S — Senior Full-Stack Product Engineer. Frameworks, LLMs and cross-platform apps. 12 solo, open-source projects on GitHub." />
-    <meta property="og:url" content="https://Mohan-S.github.io/" />
+    <meta property="og:image:alt" content="Mohan S — Full-Stack Developer, Mobile &amp; Web Developer, and UI/UX Designer." />
+    <meta property="og:url" content="https://iam-mohan.web.app/" />
     <meta property="og:type" content="profile" />
     <meta property="og:locale" content="en_US" />
     <meta property="profile:first_name" content="Mohan" />
     <meta property="profile:last_name" content="S" />
-    <meta property="profile:username" content="Mohan-S" />
+    <meta property="profile:username" content="debugmode06" />
 
     <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@MohanS" />
-    <meta name="twitter:creator" content="@MohanS" />
-    <meta name="twitter:title" content="Mohan S — Senior Full-Stack Product Engineer" />
-    <meta name="twitter:description" content="I build the whole stack: a from-scratch framework, a self-training LLM, a published component library, on-device ML, and full-stack apps. 12 solo, open-source projects. Open to full-time and freelance, remote." />
-    <meta name="twitter:image" content="https://Mohan-S.github.io/og-preview.png" />
-    <meta name="twitter:image:alt" content="Mohan S — Senior Full-Stack Product Engineer" />
+    <meta name="twitter:title" content="Mohan S — Full-Stack Developer | Mobile &amp; Web Developer | UI/UX Designer" />
+    <meta name="twitter:description" content="Full-Stack Developer experienced in responsive web and mobile applications using React.js, Flutter, Node.js, Express.js, and MongoDB." />
+    <meta name="twitter:image" content="https://iam-mohan.web.app/og-preview.png" />
+    <meta name="twitter:image:alt" content="Mohan S — Full-Stack Developer" />
 
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -97,55 +90,51 @@
     {
       "@context": "https://schema.org",
       "@type": "Person",
-      "@id": "https://Mohan-S.github.io/#person",
+      "@id": "https://iam-mohan.web.app/#person",
       "name": "Mohan S",
       "givenName": "Mohan",
       "familyName": "S",
-      "url": "https://Mohan-S.github.io/",
-      "image": { "@type": "ImageObject", "url": "https://Mohan-S.github.io/og-preview.png", "width": 1200, "height": 630 },
-      "jobTitle": "Senior Full-Stack Product Engineer",
-      "alternateName": ["Senior Software Engineer", "Full-Stack Engineer", "React Native Developer", "Next.js Developer", "AI Engineer", "Framework Author"],
-      "description": "Senior full-stack product engineer in Lahore, Pakistan. Builds the whole stack: MindeesNative (a from-scratch cross-platform framework), MindeesAI (a self-training LLM in TypeScript), MindeesUI (a published universal React Native component library), on-device ML built with WWF Pakistan, and full-stack apps with React, Next.js, React Native, Node and Python. 12 solo, open-source projects on GitHub.",
-      "email": "mailto:MohanS@gmail.com",
-      "telephone": "+92-307-477-8889",
-      "address": { "@type": "PostalAddress", "addressLocality": "Lahore", "addressRegion": "Punjab", "addressCountry": "PK" },
-      "nationality": { "@type": "Country", "name": "Pakistan" },
-      "knowsLanguage": [ { "@type": "Language", "name": "English" }, { "@type": "Language", "name": "Urdu" } ],
-      "knowsAbout": ["TypeScript", "React", "Next.js", "React Native", "Expo", "Full-stack development", "Compilers", "Signals reactivity", "CRDTs", "Node.js", "Express", "Supabase", "PostGIS", "Prisma", "MongoDB", "Large Language Models", "Mixture of Experts", "RAG", "RLHF", "PyTorch", "On-device machine learning", "TensorFlow Lite", "Design systems", "Performance optimization", "Accessibility"],
-      "hasOccupation": { "@type": "Occupation", "name": "Senior Full-Stack Product Engineer", "occupationLocation": { "@type": "City", "name": "Lahore, Pakistan" }, "skills": "TypeScript, React, Next.js, React Native, Node.js, Python, PyTorch, Supabase, MongoDB, LLM architecture, on-device ML, design systems" },
-      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Riphah International University", "address": { "@type": "PostalAddress", "addressCountry": "PK" } },
-      "worksFor": { "@type": "Organization", "name": "3STechLabs" },
-      "sameAs": ["https://github.com/Mohan-S", "https://github.com/mindees", "https://linkedin.com/in/MohanS", "https://x.com/MohanS", "https://instagram.com/MohanS", "https://www.npmjs.com/~Mohan-S"]
+      "url": "https://iam-mohan.web.app/",
+      "image": { "@type": "ImageObject", "url": "https://iam-mohan.web.app/og-preview.png", "width": 1200, "height": 630 },
+      "jobTitle": "Full-Stack Developer",
+      "alternateName": ["Mobile Developer", "Web Developer", "UI/UX Designer", "SaaS Founder"],
+      "description": "Full-Stack Developer experienced in developing responsive web and mobile applications using React.js, Flutter, Node.js, Express.js, and MongoDB. Proficient in JavaScript, Dart, RESTful APIs, database management, authentication, and UI/UX design.",
+      "email": "mailto:Mohan_s06@outlook.com",
+      "telephone": "+91-8940497627",
+      "address": { "@type": "PostalAddress", "addressLocality": "Coimbatore", "addressRegion": "Tamil Nadu", "addressCountry": "IN" },
+      "nationality": { "@type": "Country", "name": "India" },
+      "knowsLanguage": [ { "@type": "Language", "name": "English" }, { "@type": "Language", "name": "Tamil" } ],
+      "knowsAbout": ["JavaScript", "Dart", "React.js", "HTML5", "CSS3", "Flutter", "Node.js", "Express.js", "REST APIs", "MongoDB", "Figma", "Git", "GitHub", "Postman", "Agile", "Scrum", "Authentication", "CRUD"],
+      "hasOccupation": { "@type": "Occupation", "name": "Full-Stack Developer", "occupationLocation": { "@type": "City", "name": "Coimbatore, India" }, "skills": "JavaScript, Dart, React.js, Flutter, Node.js, Express.js, MongoDB, Figma, REST APIs" },
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Hindusthan Institute of Technology, Coimbatore", "address": { "@type": "PostalAddress", "addressCountry": "IN" } },
+      "worksFor": { "@type": "Organization", "name": "Dayflow.app" },
+      "sameAs": ["https://github.com/debugmode06", "https://linkedin.com/in/mohans06"]
     }
     </script>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
-      "@id": "https://Mohan-S.github.io/#website",
-      "name": "Mohan S — Senior Full-Stack Product Engineer",
-      "url": "https://Mohan-S.github.io/",
-      "description": "Senior full-stack product engineer portfolio: a from-scratch framework, a self-training LLM, a published component library, on-device ML, and full-stack apps. All solo, open-source.",
+      "@id": "https://iam-mohan.web.app/#website",
+      "name": "Mohan S — Full-Stack Developer",
+      "url": "https://iam-mohan.web.app/",
+      "description": "Full-Stack Developer, Mobile & Web Developer, and UI/UX Designer portfolio: Dayflow.app, Miraz, Smart Attendance Management System, and DairyLink.",
       "inLanguage": "en",
-      "publisher": { "@id": "https://Mohan-S.github.io/#person" },
-      "author": { "@id": "https://Mohan-S.github.io/#person" }
+      "publisher": { "@id": "https://iam-mohan.web.app/#person" },
+      "author": { "@id": "https://iam-mohan.web.app/#person" }
     }
     </script>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "ItemList",
-      "name": "Flagship open-source projects by Mohan S",
-      "numberOfItems": 8,
+      "name": "Featured projects by Mohan S",
+      "numberOfItems": 4,
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "item": { "@type": "SoftwareSourceCode", "name": "MindeesNative", "description": "A from-scratch, TypeScript-first cross-platform app framework (a React Native and Flutter alternative): signals reactivity, a compiler with enforced performance budgets, a multi-target renderer, signed OTA, CRDT sync. 10 packages on npm.", "codeRepository": "https://github.com/mindees/mindees", "programmingLanguage": "TypeScript", "author": { "@id": "https://Mohan-S.github.io/#person" } } },
-        { "@type": "ListItem", "position": 2, "item": { "@type": "SoftwareApplication", "name": "MindeesAI", "description": "A native, self-training open-source LLM in TypeScript with a DeepSeek-V3-class architecture (MoE, MLA, MTP), a continual-learning loop, RAG, and RLHF. Live demo.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Web", "url": "https://github.com/Mohan-S/mindeesai", "author": { "@id": "https://Mohan-S.github.io/#person" } } },
-        { "@type": "ListItem", "position": 3, "item": { "@type": "SoftwareApplication", "name": "MindeesUI", "description": "A published universal React Native component library (about 145 components plus 74 screen blocks) with a deterministic Layout Intelligence Layer. On npm as @mindees/ui.", "applicationCategory": "DeveloperApplication", "operatingSystem": "iOS, Android, Web", "url": "https://github.com/mindees/mindees-ui", "author": { "@id": "https://Mohan-S.github.io/#person" } } },
-        { "@type": "ListItem", "position": 4, "item": { "@type": "SoftwareApplication", "name": "ForestSentry", "description": "Offline-first React Native conservation app with on-device TFLite leaf-health AI, GPS tree registry, and PostGIS zones. Built with WWF Pakistan.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Android", "url": "https://github.com/Mohan-S/forest-sentry", "author": { "@id": "https://Mohan-S.github.io/#person" } } },
-        { "@type": "ListItem", "position": 5, "item": { "@type": "SoftwareApplication", "name": "xMind", "description": "Open-source full-stack React Native social platform with an on-device deterministic feed ranker and an Express 5 + MongoDB Atlas backend.", "applicationCategory": "SocialNetworkingApplication", "operatingSystem": "iOS, Android", "url": "https://github.com/Mohan-S/xmind-app", "author": { "@id": "https://Mohan-S.github.io/#person" } } },
-        { "@type": "ListItem", "position": 6, "item": { "@type": "SoftwareApplication", "name": "FlowMoney", "description": "Privacy-first, offline-first finance app that turns bank SMS into a private ledger on-device, with a Groq money assistant. 30+ Pakistani banks, trilingual.", "applicationCategory": "FinanceApplication", "operatingSystem": "Android", "url": "https://github.com/Mohan-S/FlowMoney", "author": { "@id": "https://Mohan-S.github.io/#person" } } },
-        { "@type": "ListItem", "position": 7, "item": { "@type": "SoftwareApplication", "name": "expo-transaction-sms-reader", "description": "A published npm package and Expo native module that turns raw banking SMS into typed transactions. 60+ institutions across PK, IN, BD, GCC.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Android", "url": "https://www.npmjs.com/package/expo-transaction-sms-reader", "author": { "@id": "https://Mohan-S.github.io/#person" } } },
-        { "@type": "ListItem", "position": 8, "item": { "@type": "SoftwareApplication", "name": "BludStack", "description": "A real-time, geo-fenced blood-donation network with atomic Postgres RPCs and live donor GPS. Live demo.", "applicationCategory": "HealthApplication", "operatingSystem": "iOS, Android", "url": "https://github.com/Mohan-S/BludStack-RN", "author": { "@id": "https://Mohan-S.github.io/#person" } } }
+        { "@type": "ListItem", "position": 1, "item": { "@type": "SoftwareApplication", "name": "Dayflow.app", "description": "Integrated SaaS ecosystem covering ERP, CRM, HRMS, and Education Management with role-based access and centralized workflows.", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "author": { "@id": "https://iam-mohan.web.app/#person" } } },
+        { "@type": "ListItem", "position": 2, "item": { "@type": "SoftwareApplication", "name": "Miraz", "description": "Agile project management platform inspired by Jira, supporting Scrum, Kanban, Sprint Planning, Task Tracking, and Role-Based Access.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Web", "author": { "@id": "https://iam-mohan.web.app/#person" } } },
+        { "@type": "ListItem", "position": 3, "item": { "@type": "SoftwareApplication", "name": "Smart Attendance Management System", "description": "Mobile & Web platform featuring Face Recognition with Wi-Fi Fingerprinting, QR-based attendance, and Smart Timetable optimization.", "applicationCategory": "EducationalApplication", "operatingSystem": "Android, iOS, Web", "author": { "@id": "https://iam-mohan.web.app/#person" } } },
+        { "@type": "ListItem", "position": 4, "item": { "@type": "SoftwareApplication", "name": "DairyLink / MilkLink", "description": "Role-based milk management platform for farmers, societies, and administrators with real-time tracking, analytics, and reporting.", "applicationCategory": "BusinessApplication", "operatingSystem": "Android, iOS, Web", "author": { "@id": "https://iam-mohan.web.app/#person" } } }
       ]
     }
     </script>
@@ -153,15 +142,15 @@
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
-      "@id": "https://Mohan-S.github.io/#breadcrumb",
+      "@id": "https://iam-mohan.web.app/#breadcrumb",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://Mohan-S.github.io/#hero" },
-        { "@type": "ListItem", "position": 2, "name": "About", "item": "https://Mohan-S.github.io/#about" },
-        { "@type": "ListItem", "position": 3, "name": "Work", "item": "https://Mohan-S.github.io/#work" },
-        { "@type": "ListItem", "position": 4, "name": "Stack", "item": "https://Mohan-S.github.io/#stack" },
-        { "@type": "ListItem", "position": 5, "name": "Process", "item": "https://Mohan-S.github.io/#process" },
-        { "@type": "ListItem", "position": 6, "name": "Experience", "item": "https://Mohan-S.github.io/#experience" },
-        { "@type": "ListItem", "position": 7, "name": "Contact", "item": "https://Mohan-S.github.io/#contact" }
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://iam-mohan.web.app/#hero" },
+        { "@type": "ListItem", "position": 2, "name": "About", "item": "https://iam-mohan.web.app/#about" },
+        { "@type": "ListItem", "position": 3, "name": "Work", "item": "https://iam-mohan.web.app/#work" },
+        { "@type": "ListItem", "position": 4, "name": "Stack", "item": "https://iam-mohan.web.app/#stack" },
+        { "@type": "ListItem", "position": 5, "name": "Process", "item": "https://iam-mohan.web.app/#process" },
+        { "@type": "ListItem", "position": 6, "name": "Experience", "item": "https://iam-mohan.web.app/#experience" },
+        { "@type": "ListItem", "position": 7, "name": "Contact", "item": "https://iam-mohan.web.app/#contact" }
       ]
     }
     </script>
@@ -169,13 +158,12 @@
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "@id": "https://Mohan-S.github.io/#faq",
+      "@id": "https://iam-mohan.web.app/#faq",
       "mainEntity": [
-        { "@type": "Question", "name": "Is Mohan S available to hire?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Mohan is open to full-time roles, freelance builds, and consulting on architecture. Remote-first from Lahore, Pakistan, with comfortable overlap across US and EU hours. He reads every message himself and replies within a day." } },
-        { "@type": "Question", "name": "What does Mohan S build?", "acceptedAnswer": { "@type": "Answer", "text": "The whole stack. A from-scratch cross-platform framework (MindeesNative), a self-training LLM in TypeScript (MindeesAI), a published React Native component library (MindeesUI), on-device ML built with WWF Pakistan (ForestSentry), and full-stack apps with React, Next.js, React Native, Node and Python." } },
-        { "@type": "Question", "name": "Are these real projects, and can I see the code?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every project is solo and open-source, with public source on GitHub at github.com/Mohan-S and github.com/mindees. The framework, the LLM, and the component library are all public repositories you can read, run, and verify." } },
-        { "@type": "Question", "name": "Which tech stack does Mohan S work in?", "acceptedAnswer": { "@type": "Answer", "text": "TypeScript across the board. React 19 and Next.js 16 on the web, React Native and Expo on mobile, Node, Express, Supabase with PostGIS, MongoDB, and Prisma on the backend, PyTorch and transformers.js for models." } },
-        { "@type": "Question", "name": "How can I contact Mohan S?", "acceptedAnswer": { "@type": "Answer", "text": "Email MohanS@gmail.com, or reach him on LinkedIn (linkedin.com/in/MohanS), GitHub (github.com/Mohan-S), or X (x.com/MohanS). Mobile and WhatsApp: +92 307 477 8889." } }
+        { "@type": "Question", "name": "Is Mohan S available to hire?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Mohan is open to full-time roles, freelance projects, and product collaborations. Based in Coimbatore, India, and available remotely." } },
+        { "@type": "Question", "name": "What does Mohan S build?", "acceptedAnswer": { "@type": "Answer", "text": "Responsive web and mobile applications using React.js, Flutter, Node.js, Express.js, and MongoDB—including Dayflow.app, Miraz, Smart Attendance Management System, and DairyLink / MilkLink." } },
+        { "@type": "Question", "name": "Which tech stack does Mohan S work in?", "acceptedAnswer": { "@type": "Answer", "text": "JavaScript and Dart across React.js, HTML5, CSS3, Flutter, Node.js, Express.js, REST APIs, MongoDB, and Figma." } },
+        { "@type": "Question", "name": "How can I contact Mohan S?", "acceptedAnswer": { "@type": "Answer", "text": "Email Mohan_s06@outlook.com, or reach him on LinkedIn (linkedin.com/in/mohans06), GitHub (github.com/debugmode06), or phone/WhatsApp (+91 8940497627)." } }
       ]
     }
     </script>
@@ -183,16 +171,16 @@
     {
       "@context": "https://schema.org",
       "@type": "WebPage",
-      "@id": "https://Mohan-S.github.io/#webpage",
-      "url": "https://Mohan-S.github.io/",
-      "name": "Mohan S — Senior Full-Stack Product Engineer",
-      "isPartOf": { "@id": "https://Mohan-S.github.io/#website" },
-      "about": { "@id": "https://Mohan-S.github.io/#person" },
-      "primaryImageOfPage": { "@type": "ImageObject", "url": "https://Mohan-S.github.io/og-preview.png", "width": 1200, "height": 630 },
+      "@id": "https://iam-mohan.web.app/#webpage",
+      "url": "https://iam-mohan.web.app/",
+      "name": "Mohan S — Full-Stack Developer",
+      "isPartOf": { "@id": "https://iam-mohan.web.app/#website" },
+      "about": { "@id": "https://iam-mohan.web.app/#person" },
+      "primaryImageOfPage": { "@type": "ImageObject", "url": "https://iam-mohan.web.app/og-preview.png", "width": 1200, "height": 630 },
       "inLanguage": "en",
       "datePublished": "2025-01-15",
-      "dateModified": "2026-06-07",
-      "breadcrumb": { "@id": "https://Mohan-S.github.io/#breadcrumb" },
+      "dateModified": "2026-11-30",
+      "breadcrumb": { "@id": "https://iam-mohan.web.app/#breadcrumb" },
       "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", "#about-thesis"] }
     }
     </script>
@@ -202,27 +190,21 @@
     <script type="module" src="/src/main.tsx"></script>
 
     <noscript>
-      <h1>Mohan S — Senior Full-Stack Product Engineer</h1>
-      <p>Most engineers pick a layer. I build all of them: a from-scratch cross-platform framework, a self-training LLM in TypeScript, a published component library, on-device ML, and full-stack apps. Every project is solo and open-source, on GitHub.</p>
-      <p>Based in Lahore, Pakistan. Open to full-time roles, freelance builds, and consulting, remote, replies within 24 hours.</p>
-      <p>Contact: <a href="mailto:MohanS@gmail.com">MohanS@gmail.com</a>, Mobile / WhatsApp: +92 307 477 8889.</p>
+      <h1>Mohan S — Full-Stack Developer | Mobile &amp; Web Developer | UI/UX Designer</h1>
+      <p>Full-Stack Developer experienced in developing responsive web and mobile applications using React.js, Flutter, Node.js, Express.js, and MongoDB. Freelance developer and SaaS founder of Dayflow.app.</p>
+      <p>Based in Coimbatore, Tamil Nadu, India. Open to full-time roles and freelance collaborations.</p>
+      <p>Contact: <a href="mailto:Mohan_s06@outlook.com">Mohan_s06@outlook.com</a>, Phone / WhatsApp: +91 8940497627.</p>
       <ul>
-        <li><a href="https://github.com/Mohan-S">GitHub: Mohan-S</a></li>
-        <li><a href="https://github.com/mindees">GitHub org: mindees</a></li>
-        <li><a href="https://linkedin.com/in/MohanS">LinkedIn: MohanS</a></li>
-        <li><a href="https://x.com/MohanS">X: @MohanS</a></li>
+        <li><a href="https://github.com/debugmode06">GitHub: debugmode06</a></li>
+        <li><a href="https://linkedin.com/in/mohans06">LinkedIn: mohans06</a></li>
         <li><a href="/resume.pdf">Resume (PDF)</a></li>
       </ul>
-      <h2>Flagship open-source work</h2>
+      <h2>Featured Projects</h2>
       <ol>
-        <li><a href="https://github.com/mindees/mindees">MindeesNative</a>: a from-scratch, TypeScript-first cross-platform app framework (a React Native and Flutter alternative).</li>
-        <li><a href="https://github.com/Mohan-S/mindeesai">MindeesAI</a>: a native, self-training open-source LLM in TypeScript. Live demo at mindeesai.vercel.app.</li>
-        <li><a href="https://github.com/mindees/mindees-ui">MindeesUI</a>: a published universal React Native component library. On npm as @mindees/ui.</li>
-        <li><a href="https://github.com/Mohan-S/forest-sentry">ForestSentry</a>: offline-first on-device leaf-health AI, built with WWF Pakistan.</li>
-        <li><a href="https://github.com/Mohan-S/xmind-app">xMind</a>: full-stack social platform with an on-device feed ranker.</li>
-        <li><a href="https://github.com/Mohan-S/FlowMoney">FlowMoney</a>: privacy-first finance app that turns bank SMS into a private ledger.</li>
-        <li><a href="https://www.npmjs.com/package/expo-transaction-sms-reader">expo-transaction-sms-reader</a>: a published Expo native module that parses banking SMS.</li>
-        <li><a href="https://github.com/Mohan-S/BludStack-RN">BludStack</a>: a real-time, geo-fenced blood-donation network. Live demo at blud-stack-rn.vercel.app.</li>
+        <li>Dayflow.app: Integrated SaaS ecosystem covering ERP, CRM, HRMS, and Education Management.</li>
+        <li>Miraz: Agile software management platform supporting Scrum and Kanban workflows.</li>
+        <li>Smart Attendance Management System: Face Recognition with Wi-Fi Fingerprinting, QR attendance, and Smart Timetable optimization.</li>
+        <li>DairyLink / MilkLink: Role-based milk management platform for farmers, societies, and administrators.</li>
       </ol>
     </noscript>
   </body>
