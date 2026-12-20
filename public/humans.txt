@@ -1,5 +1,6 @@
 /* TEAM */
-  Full-Stack Developer: Mohan S
+  Developer:  Mohan Sundar (Mohan S / Mohan2007)
+  Website:    https://iam-mohan.web.app/
   Contact:    Mohan_s06 [at] outlook.com
   GitHub:     @debugmode06
   LinkedIn:   /in/mohans06

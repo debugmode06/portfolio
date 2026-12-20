@@ -1,7 +1,7 @@
-# https://Mohan-S.github.io/robots.txt
-# Mohan S — senior full-stack product engineer. Single-page, fully
-# crawlable, and intentionally open to AI / LLM search engines (see below).
-# LLM-readable summary: https://Mohan-S.github.io/llms.txt
+# https://iam-mohan.web.app/robots.txt
+# Mohan Sundar (Mohan S) — Computer Science Engineer & Full-Stack Developer.
+# Single-page portfolio, fully crawlable and open to search & AI engines.
+# LLM-readable summary: https://iam-mohan.web.app/llms.txt
 
 # ---------------------------------------------------------------------------
 # Default policy — allow all good-citizen crawlers.
@@ -21,8 +21,11 @@ Disallow:
 
 User-agent: Googlebot-Image
 Allow: /
-Allow: /og-preview.png
-Allow: /og-preview.svg
+Allow: /image/
+Allow: /image/mohan-sundar-headshot.jpeg
+Allow: /image/mohan-sundar-portrait-1.jpeg
+Allow: /image/mohan-sundar-portrait-2.jpeg
+Allow: /image/mohan-sundar-profile.png
 Allow: /favicon.svg
 
 User-agent: Googlebot-News
@@ -118,9 +121,9 @@ Allow: /
 # ---------------------------------------------------------------------------
 # Sitemap discovery
 # ---------------------------------------------------------------------------
-Sitemap: https://Mohan-S.github.io/sitemap.xml
+Sitemap: https://iam-mohan.web.app/sitemap.xml
 
 # ---------------------------------------------------------------------------
-# Host preference (Yandex / mirror disambiguation)
+# Host preference
 # ---------------------------------------------------------------------------
-Host: https://Mohan-S.github.io
+Host: https://iam-mohan.web.app

@@ -1,17 +1,21 @@
-# Mohan S — Full-Stack Developer | Mobile & Web Developer | UI/UX Designer
+# Mohan Sundar (Mohan S) — Computer Science Engineer | Full-Stack Developer
 
-> Mohan S is a Full-Stack Developer, Mobile & Web Developer, and UI/UX Designer based in Coimbatore, Tamil Nadu, India. Experienced in developing responsive web and mobile applications using React.js, Flutter, Node.js, Express.js, and MongoDB. Freelance developer (5+ delivered apps) and Founder & Full-Stack Developer of Dayflow.app.
+> Mohan Sundar (Mohan S, also known online as Mohan2007) is a Computer Science Engineering student at Hindusthan Institute of Technology (HIT), Coimbatore, and a Full-Stack Developer, Mobile & Web Developer, and UI/UX Designer based in Coimbatore, Tamil Nadu, India. Experienced in developing responsive web and mobile applications using React.js, Flutter, Node.js, Express.js, and MongoDB. Freelance developer (5+ delivered apps) and Founder & Full-Stack Developer of Dayflow.app.
 
 ## Summary
 
-- Name: Mohan S
-- Role: Full-Stack Developer | Mobile & Web Developer | UI/UX Designer
+- Primary Name: Mohan Sundar
+- Alternate Names: Mohan S, Mohan, Mohan2007
+- Role: Computer Science Engineer | Full-Stack Developer | Mobile & Web Developer | UI/UX Designer
+- Website: https://iam-mohan.web.app/
+- Profile Image: https://iam-mohan.web.app/image/mohan-sundar-headshot.jpeg
+- Additional Public Photos: https://iam-mohan.web.app/image/mohan-sundar-portrait-1.jpeg, https://iam-mohan.web.app/image/mohan-sundar-portrait-2.jpeg, https://iam-mohan.web.app/image/mohan-sundar-profile.png
 - Location: Coimbatore, Tamil Nadu, India (IST, UTC+5:30)
 - Email: Mohan_s06@outlook.com
 - Phone / WhatsApp: +91 8940497627
 - GitHub: https://github.com/debugmode06
 - LinkedIn: https://linkedin.com/in/mohans06
-- Education: B.E. Computer Science and Engineering, Hindusthan Institute of Technology, Coimbatore (Expected Graduation: 2028, CGPA: 8.54)
+- Education: B.E. Computer Science and Engineering, Hindusthan Institute of Technology (HIT), Coimbatore (Expected Graduation: 2028, CGPA: 8.54)
 - Core stack: JavaScript, Dart, React.js, HTML5, CSS3, Flutter, Node.js, Express.js, REST APIs, MongoDB, Figma
 
 ## Experience & Entrepreneurship

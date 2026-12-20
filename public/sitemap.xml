@@ -1,9 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://Mohan-S.github.io/</loc>
-    <lastmod>2026-06-08</lastmod>
+    <loc>https://iam-mohan.web.app/</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://iam-mohan.web.app/image/mohan-sundar-headshot.jpeg</image:loc>
+      <image:title>Mohan Sundar (Mohan S) — Computer Science Engineer and Full-Stack Developer</image:title>
+      <image:caption>Official headshot of Mohan Sundar (Mohan S), Computer Science Engineer and Full-Stack Developer in Coimbatore, India.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://iam-mohan.web.app/image/mohan-sundar-portrait-1.jpeg</image:loc>
+      <image:title>Mohan Sundar (Mohan S) — Developer Portrait</image:title>
+      <image:caption>Portrait photograph of Mohan Sundar (Mohan S), Full-Stack Developer.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://iam-mohan.web.app/image/mohan-sundar-portrait-2.jpeg</image:loc>
+      <image:title>Mohan Sundar (Mohan S) — Full-Stack Developer Portrait</image:title>
+      <image:caption>Public portrait photograph of Mohan Sundar (Mohan S).</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://iam-mohan.web.app/image/mohan-sundar-profile.png</image:loc>
+      <image:title>Mohan Sundar (Mohan S) — Portfolio Hero Portrait</image:title>
+      <image:caption>Portfolio hero cutout photograph of Mohan Sundar (Mohan S).</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://iam-mohan.web.app/resume.pdf</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

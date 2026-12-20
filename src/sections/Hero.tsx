@@ -70,7 +70,7 @@ export default function Hero() {
             </motion.div>
 
             <h1
-              aria-label="Mohan S — Full-Stack Developer, Mobile Developer and UI/UX Designer"
+              aria-label="Mohan Sundar (Mohan S) — Computer Science Engineer, Full-Stack Developer, Mobile Developer and UI/UX Designer"
               className="hero-name mt-3 text-mega text-[color:var(--ink)]"
             >
               <span aria-hidden="true" className="block whitespace-nowrap">
@@ -160,8 +160,8 @@ export default function Hero() {
               <div className="hero-portrait-cutout">
                 <img
                   className="hero-portrait-image"
-                  src="/image/Casual%20Maroon%20Shirt%20Portrait%20Cutout.png"
-                  alt="Mohan S wearing a maroon shirt"
+                  src="/image/mohan-sundar-profile.png"
+                  alt="Mohan Sundar (Mohan S), Computer Science Engineer and Full-Stack Developer"
                   width={1074}
                   height={1473}
                   fetchPriority="high"

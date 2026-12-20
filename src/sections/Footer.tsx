@@ -109,8 +109,9 @@ export default function Footer() {
               </button>
 
               <p className="mt-4 max-w-[38ch] text-[0.92rem] leading-[1.6] text-[#526079]">
-                Full-Stack Developer, Mobile &amp; Web Developer, and UI/UX Designer building
-                React.js, Flutter, Node.js, and MongoDB products—and founding Dayflow.app.
+                Mohan Sundar (Mohan S · Mohan2007) — Computer Science Engineer and Full-Stack
+                Developer building React.js, Flutter, Node.js, and MongoDB products—and founding
+                Dayflow.app.
               </p>
 
               <div className="mt-5 flex flex-col items-start gap-2.5">
@@ -279,7 +280,7 @@ export default function Footer() {
       <div className="w-full border-t border-[#E2E8F0] bg-white">
         <div className="footer-inner flex flex-col gap-4 py-4 text-[0.8rem] text-[#526079] md:flex-row md:items-center md:justify-between">
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2 tabular-nums">
-            <p>© {year} Mohan S. All rights reserved.</p>
+            <p>© {year} Mohan Sundar (Mohan S). All rights reserved.</p>
             <p className="inline-flex items-center gap-1.5">
               <Code2 size={14} strokeWidth={1.7} aria-hidden="true" className="text-[#64748B]" />
               <span>Built with React 19 + Vite</span>

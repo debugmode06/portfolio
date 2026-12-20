@@ -1,7 +1,7 @@
 {
-  "name": "Mohan S — Senior Full-Stack Product Engineer",
-  "short_name": "Mohan S",
-  "description": "Senior full-stack product engineer. I build the whole stack: a from-scratch cross-platform framework, a self-training LLM in TypeScript, a published component library, on-device ML, and full-stack apps. 12 solo, open-source projects on GitHub.",
+  "name": "Mohan Sundar | Computer Science Engineer | Developer Portfolio",
+  "short_name": "Mohan Sundar",
+  "description": "Mohan Sundar (Mohan S) — Computer Science Engineer at HIT Coimbatore and Full-Stack Developer building responsive web and mobile applications with React.js, Flutter, Node.js, and MongoDB.",
   "start_url": "/",
   "scope": "/",
   "id": "/",
@@ -20,32 +20,31 @@
   ],
   "screenshots": [
     {
-      "src": "/og-preview.svg",
-      "sizes": "1200x630",
-      "type": "image/svg+xml",
-      "form_factor": "wide",
-      "label": "Mohan S — Senior Full-Stack Product Engineer portfolio cover"
+      "src": "/image/mohan-sundar-headshot.jpeg",
+      "sizes": "1254x1254",
+      "type": "image/jpeg",
+      "label": "Mohan Sundar (Mohan S) — Computer Science Engineer and Full-Stack Developer"
     }
   ],
   "shortcuts": [
     {
       "name": "Selected work",
       "short_name": "Work",
-      "description": "Eight flagship open-source projects, every claim grounded in a public repo.",
+      "description": "Featured SaaS, web, and mobile projects including Dayflow.app, Miraz, Smart Attendance System, and DairyLink.",
       "url": "/#work",
       "icons": [{ "src": "/favicon.svg", "sizes": "any" }]
     },
     {
-      "name": "Hire Mohan",
+      "name": "Hire Mohan Sundar",
       "short_name": "Hire",
-      "description": "Open an email draft. Replies within 24 hours.",
+      "description": "Contact Mohan Sundar (Mohan S) for full-time or freelance opportunities.",
       "url": "/#contact",
       "icons": [{ "src": "/favicon.svg", "sizes": "any" }]
     },
     {
       "name": "Resume (PDF)",
       "short_name": "Resume",
-      "description": "Senior full-stack product engineer resume.",
+      "description": "Mohan Sundar (Mohan S) — Computer Science Engineer & Full-Stack Developer resume.",
       "url": "/resume.pdf",
       "icons": [{ "src": "/favicon.svg", "sizes": "any" }]
     }

@@ -39,9 +39,10 @@ export default function About() {
           delay={0.1}
           className="mx-auto mt-8 max-w-[60ch] text-lede text-[color:var(--ink-muted)]"
         >
-          Full-Stack Developer, Mobile &amp; Web Developer, and UI/UX Designer based in Coimbatore,
-          India. Proficient in JavaScript, Dart, React.js, Flutter, Node.js, Express.js, MongoDB,
-          RESTful APIs, and Agile software development.
+          Mohan Sundar (Mohan S) — Computer Science Engineering student at Hindusthan Institute of
+          Technology (HIT), Coimbatore, and Full-Stack, Mobile &amp; Web Developer. Proficient in
+          JavaScript, Dart, React.js, Flutter, Node.js, Express.js, MongoDB, RESTful APIs, and
+          Agile software development.
         </Reveal>
 
         <Reveal delay={0.16} className="mt-9">
